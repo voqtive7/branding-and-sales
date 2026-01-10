@@ -74,7 +74,7 @@ const AboutUs = () => {
             </h2>
             
             <p className="body-lg" style={{ marginBottom: '24px' }}>
-              Voqtive7 is not an agency. We are a growth partner that designs, activates, and scales your entire customer acquisition and conversion engine — from first click to real conversations.
+              voqtive7 is not an agency. We are a growth partner that designs, activates, and scales your entire customer acquisition and conversion engine — from first click to real conversations.
             </p>
 
             <p className="body-md" style={{ marginBottom: '32px', color: 'var(--text-muted)' }}>

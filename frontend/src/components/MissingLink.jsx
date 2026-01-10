@@ -119,7 +119,7 @@ const MissingLink = () => {
                 marginBottom: '12px',
                 textTransform: 'uppercase',
                 letterSpacing: '1px'
-              }}>✓ THE <span style={{ fontSize: '12px' }}>voqtive7</span> SOLUTION</h4>
+              }}>✓ THE <span style={{ textTransform: 'none', fontSize: '14px' }}>voqtive7</span> SOLUTION</h4>
               <p className="body-md" style={{
                 color: 'var(--text-primary)',
                 lineHeight: '1.8',
