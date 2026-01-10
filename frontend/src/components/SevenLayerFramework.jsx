@@ -44,113 +44,229 @@ const SevenLayerFramework = () => {
             The 7-Layer <span style={{ color: 'var(--accent-primary)' }}>Revenue Engine</span>
           </h2>
           <p className="body-lg" style={{ maxWidth: '700px', margin: '0 auto' }}>
-            Our proven framework that transforms businesses into growth machines
+            Each layer compounds upon the last, building unstoppable growth momentum
           </p>
         </div>
 
-        {/* Layer Cards Grid */}
+        {/* Vertical Engine Stack */}
         <div style={{
-          display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
-          gap: '24px'
+          maxWidth: '900px',
+          margin: '0 auto',
+          position: 'relative'
         }}>
-          {sevenLayers.map((layer, index) => {
+          {/* Central energy core line */}
+          <div style={{
+            position: 'absolute',
+            left: '50%',
+            top: '0',
+            bottom: '0',
+            width: '4px',
+            background: 'linear-gradient(to bottom, var(--accent-primary), var(--electric-blue))',
+            transform: 'translateX(-50%)',
+            zIndex: 1,
+            opacity: 0.3,
+            boxShadow: '0 0 20px var(--accent-primary)'
+          }} />
+
+          {/* Energy particles flowing up */}
+          <div style={{
+            position: 'absolute',
+            left: '50%',
+            top: '100%',
+            width: '2px',
+            height: '50px',
+            background: 'var(--accent-primary)',
+            transform: 'translateX(-50%)',
+            animation: 'energy-flow 2s ease-in-out infinite',
+            zIndex: 2
+          }} />
+
+          {/* Layer Cards - Bottom to Top */}
+          {sevenLayers.slice().reverse().map((layer, index) => {
             const Icon = iconMap[layer.icon];
+            const reversedId = sevenLayers.length - index;
+            
             return (
-              <div key={layer.id} className="feature-card" style={{
-                animation: `fade-in-up 0.6s ease-out ${index * 0.1}s backwards`,
-                padding: 0,
-                overflow: 'hidden'
+              <div key={layer.id} style={{
+                position: 'relative',
+                marginBottom: '32px',
+                animation: `fade-in-up 0.6s ease-out ${index * 0.1}s backwards`
               }}>
-                {/* Layer Image */}
-                <div style={{
+                {/* Energy flow connector */}
+                {index < sevenLayers.length - 1 && (
+                  <div style={{
+                    position: 'absolute',
+                    left: '50%',
+                    top: '-32px',
+                    transform: 'translateX(-50%)',
+                    width: '80px',
+                    height: '32px',
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    zIndex: 2
+                  }}>
+                    <div style={{
+                      fontSize: '32px',
+                      color: 'var(--accent-primary)',
+                      animation: 'pulse-arrow 2s ease-in-out infinite',
+                      textShadow: '0 0 20px var(--accent-primary)'
+                    }}>↑</div>
+                  </div>
+                )}
+
+                <div className="feature-card" style={{
+                  padding: 0,
+                  overflow: 'hidden',
                   position: 'relative',
-                  height: '180px',
-                  overflow: 'hidden'
+                  zIndex: 3,
+                  background: 'var(--bg-secondary)',
+                  border: '2px solid var(--border-subtle)',
+                  transition: 'all 0.3s ease'
                 }}>
-                  <img 
-                    src={layer.image} 
-                    alt={layer.title}
-                    style={{
-                      width: '100%',
-                      height: '100%',
-                      objectFit: 'cover',
-                      transition: 'transform 0.3s ease'
-                    }}
-                    className="layer-image"
-                  />
                   <div style={{
-                    position: 'absolute',
-                    top: 0,
-                    left: 0,
-                    right: 0,
-                    bottom: 0,
-                    background: 'linear-gradient(180deg, transparent 0%, rgba(17, 17, 19, 0.9) 100%)'
-                  }} />
-                  
-                  {/* Layer Number Badge */}
-                  <div style={{
-                    position: 'absolute',
-                    top: '16px',
-                    left: '16px',
-                    width: '48px',
-                    height: '48px',
-                    borderRadius: '12px',
-                    background: 'rgba(218, 255, 1, 0.95)',
-                    backdropFilter: 'blur(8px)',
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'center',
-                    color: 'var(--bg-primary)',
-                    fontSize: '20px',
-                    fontWeight: '900',
-                    boxShadow: '0 4px 12px rgba(218, 255, 1, 0.3)'
-                  }}>
-                    {layer.id}
+                    display: 'grid',
+                    gridTemplateColumns: '300px 1fr',
+                    gap: 0
+                  }} className="layer-grid">
+                    {/* Left: Image */}
+                    <div style={{
+                      position: 'relative',
+                      height: '200px',
+                      overflow: 'hidden'
+                    }}>
+                      <img 
+                        src={layer.image} 
+                        alt={layer.title}
+                        style={{
+                          width: '100%',
+                          height: '100%',
+                          objectFit: 'cover',
+                          transition: 'transform 0.3s ease'
+                        }}
+                        className="layer-image"
+                      />
+                      <div style={{
+                        position: 'absolute',
+                        inset: 0,
+                        background: 'linear-gradient(90deg, transparent 0%, rgba(26, 28, 30, 0.95) 100%)'
+                      }} />
+                      
+                      {/* Layer Number Badge */}
+                      <div style={{
+                        position: 'absolute',
+                        top: '16px',
+                        left: '16px',
+                        width: '56px',
+                        height: '56px',
+                        borderRadius: '12px',
+                        background: 'rgba(218, 255, 1, 0.95)',
+                        backdropFilter: 'blur(8px)',
+                        display: 'flex',
+                        flexDirection: 'column',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        boxShadow: '0 4px 12px rgba(218, 255, 1, 0.4)'
+                      }}>
+                        <div style={{
+                          fontSize: '10px',
+                          color: 'var(--bg-primary)',
+                          fontWeight: '600',
+                          textTransform: 'uppercase',
+                          letterSpacing: '1px'
+                        }}>LAYER</div>
+                        <div style={{
+                          fontSize: '24px',
+                          color: 'var(--bg-primary)',
+                          fontWeight: '900',
+                          lineHeight: '1'
+                        }}>{reversedId}</div>
+                      </div>
+                    </div>
+
+                    {/* Right: Content */}
+                    <div style={{ 
+                      padding: '32px',
+                      display: 'flex',
+                      flexDirection: 'column',
+                      justifyContent: 'center'
+                    }}>
+                      {/* Icon */}
+                      <div style={{
+                        width: '48px',
+                        height: '48px',
+                        borderRadius: '12px',
+                        background: 'var(--accent-bg)',
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        marginBottom: '16px',
+                        color: 'var(--accent-primary)'
+                      }}>
+                        <Icon size={24} />
+                      </div>
+
+                      <h3 style={{ 
+                        fontSize: '24px',
+                        fontWeight: '700',
+                        marginBottom: '8px',
+                        color: 'var(--text-primary)'
+                      }}>{layer.title}</h3>
+                      
+                      <p style={{
+                        color: 'var(--accent-primary)',
+                        fontSize: '14px',
+                        fontWeight: '600',
+                        marginBottom: '12px'
+                      }}>{layer.description}</p>
+                      
+                      <p style={{
+                        color: 'var(--text-muted)',
+                        fontSize: '15px',
+                        lineHeight: '1.6'
+                      }}>{layer.details}</p>
+                    </div>
                   </div>
 
-                  {/* Icon Badge */}
+                  {/* Energy glow on hover */}
                   <div style={{
                     position: 'absolute',
-                    top: '16px',
-                    right: '16px',
-                    width: '48px',
-                    height: '48px',
-                    borderRadius: '12px',
-                    background: 'rgba(26, 28, 30, 0.95)',
-                    backdropFilter: 'blur(8px)',
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'center',
-                    border: '1px solid var(--border-subtle)',
-                    color: 'var(--accent-primary)'
-                  }}>
-                    <Icon size={24} />
-                  </div>
-                </div>
-
-                {/* Layer Content */}
-                <div style={{ padding: '24px' }}>
-                  <h3 className="h2" style={{ 
-                    marginBottom: '8px',
-                    color: 'var(--text-primary)',
-                    fontSize: '20px'
-                  }}>{layer.title}</h3>
-                  <p style={{
-                    color: 'var(--accent-primary)',
-                    fontSize: '14px',
-                    fontWeight: '600',
-                    marginBottom: '12px'
-                  }}>{layer.description}</p>
-                  <p className="body-md" style={{
-                    color: 'var(--text-muted)',
-                    fontSize: '14px',
-                    lineHeight: '1.6'
-                  }}>{layer.details}</p>
+                    inset: 0,
+                    background: 'linear-gradient(90deg, transparent, rgba(218, 255, 1, 0.05), transparent)',
+                    opacity: 0,
+                    transition: 'opacity 0.3s ease',
+                    pointerEvents: 'none'
+                  }} className="layer-glow" />
                 </div>
               </div>
             );
           })}
+
+          {/* Bottom Foundation Label */}
+          <div style={{
+            textAlign: 'center',
+            marginTop: '40px',
+            padding: '24px',
+            background: 'var(--bg-secondary)',
+            border: '2px solid var(--accent-primary)',
+            borderRadius: '12px'
+          }}>
+            <div style={{
+              fontSize: '14px',
+              color: 'var(--text-muted)',
+              marginBottom: '8px',
+              textTransform: 'uppercase',
+              letterSpacing: '2px'
+            }}>ENGINE OUTPUT</div>
+            <div style={{
+              fontSize: '32px',
+              fontWeight: '900',
+              background: 'linear-gradient(135deg, var(--accent-primary), var(--electric-blue))',
+              WebkitBackgroundClip: 'text',
+              WebkitTextFillColor: 'transparent',
+              backgroundClip: 'text'
+            }}>Accelerated Revenue Growth</div>
+          </div>
         </div>
       </div>
 
@@ -158,8 +274,49 @@ const SevenLayerFramework = () => {
         .layer-image {
           transition: transform 0.3s ease;
         }
+        
+        .feature-card:hover {
+          border-color: var(--accent-primary) !important;
+          box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4), 0 0 40px rgba(218, 255, 1, 0.2) !important;
+          transform: translateX(8px);
+        }
+        
         .feature-card:hover .layer-image {
           transform: scale(1.05);
+        }
+        
+        .feature-card:hover .layer-glow {
+          opacity: 1 !important;
+        }
+
+        @keyframes energy-flow {
+          0% { 
+            top: 100%;
+            opacity: 1;
+            height: 50px;
+          }
+          100% { 
+            top: -50px;
+            opacity: 0;
+            height: 100px;
+          }
+        }
+
+        @keyframes pulse-arrow {
+          0%, 100% { 
+            transform: translateY(0);
+            opacity: 0.6;
+          }
+          50% { 
+            transform: translateY(-8px);
+            opacity: 1;
+          }
+        }
+
+        @media (max-width: 768px) {
+          .layer-grid {
+            grid-template-columns: 1fr !important;
+          }
         }
       `}</style>
     </section>
