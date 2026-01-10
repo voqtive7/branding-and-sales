@@ -15,7 +15,8 @@ logger = logging.getLogger(__name__)
 # Initialize Resend
 resend.api_key = os.environ.get('RESEND_API_KEY', '')
 SENDER_EMAIL = os.environ.get('SENDER_EMAIL', 'onboarding@resend.dev')
-RECIPIENT_EMAIL = 'info@voqtive7.com'
+# For testing: emails go to your verified Resend email until domain is verified
+RECIPIENT_EMAIL = os.environ.get('RECIPIENT_EMAIL', 'parthsarthisharma41@gmail.com')
 
 # Create router
 router = APIRouter()
