@@ -1,12 +1,26 @@
-import React from 'react';
-import { ArrowRight, Zap } from 'lucide-react';
+import React, { useState } from 'react';
+import { ArrowRight, Zap, Play, Pause } from 'lucide-react';
 import { stats } from '../data/mockData';
 
 const Hero = () => {
+  const [isPlaying, setIsPlaying] = useState(true);
+  const videoRef = React.useRef(null);
+
   const scrollToContact = () => {
     const element = document.getElementById('contact');
     if (element) {
       element.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
+  const toggleVideo = () => {
+    if (videoRef.current) {
+      if (isPlaying) {
+        videoRef.current.pause();
+      } else {
+        videoRef.current.play();
+      }
+      setIsPlaying(!isPlaying);
     }
   };
 
@@ -20,19 +34,26 @@ const Hero = () => {
       position: 'relative',
       overflow: 'hidden'
     }}>
-      {/* Background Image with Overlay */}
-      <div style={{
-        position: 'absolute',
-        top: 0,
-        left: 0,
-        right: 0,
-        bottom: 0,
-        backgroundImage: 'url(https://images.pexels.com/photos/8728244/pexels-photo-8728244.jpeg)',
-        backgroundSize: 'cover',
-        backgroundPosition: 'center',
-        opacity: 0.15,
-        zIndex: 0
-      }} />
+      {/* Hero Video Background */}
+      <video
+        ref={videoRef}
+        autoPlay
+        muted
+        loop
+        playsInline
+        style={{
+          position: 'absolute',
+          top: 0,
+          left: 0,
+          width: '100%',
+          height: '100%',
+          objectFit: 'cover',
+          opacity: 0.25,
+          zIndex: 0
+        }}
+      >
+        <source src="https://cdn.pixabay.com/video/2023/04/17/159238-819828064_large.mp4" type="video/mp4" />
+      </video>
       
       {/* Gradient Overlay */}
       <div style={{
@@ -41,9 +62,35 @@ const Hero = () => {
         left: 0,
         right: 0,
         bottom: 0,
-        background: 'linear-gradient(135deg, rgba(17, 17, 19, 0.95) 0%, rgba(26, 28, 30, 0.85) 100%)',
+        background: 'linear-gradient(135deg, rgba(17, 17, 19, 0.92) 0%, rgba(26, 28, 30, 0.88) 100%)',
         zIndex: 1
       }} />
+
+      {/* Video Control Button */}
+      <button
+        onClick={toggleVideo}
+        style={{
+          position: 'absolute',
+          bottom: '40px',
+          right: '40px',
+          width: '48px',
+          height: '48px',
+          borderRadius: '50%',
+          background: 'rgba(255, 255, 255, 0.1)',
+          backdropFilter: 'blur(10px)',
+          border: '1px solid rgba(255, 255, 255, 0.2)',
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center',
+          cursor: 'pointer',
+          transition: 'all 0.2s ease',
+          zIndex: 10,
+          color: 'white'
+        }}
+        className="video-control"
+      >
+        {isPlaying ? <Pause size={20} /> : <Play size={20} />}
+      </button>
 
       <div className="container" style={{ position: 'relative', zIndex: 2 }}>
         <div style={{
