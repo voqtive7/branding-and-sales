@@ -3,9 +3,11 @@ import "./App.css";
 import "./styles/voqtive.css";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
+import ProcessFlow from "./components/ProcessFlow";
 import SevenLayerFramework from "./components/SevenLayerFramework";
 import MissingLink from "./components/MissingLink";
 import AIPowered from "./components/AIPowered";
+import AboutUs from "./components/AboutUs";
 import Industries from "./components/Industries";
 import ContactForm from "./components/ContactForm";
 import Footer from "./components/Footer";
@@ -15,9 +17,11 @@ function App() {
     <div className="App">
       <Navbar />
       <Hero />
+      <ProcessFlow />
       <SevenLayerFramework />
       <MissingLink />
       <AIPowered />
+      <AboutUs />
       <Industries />
       <ContactForm />
       <Footer />
