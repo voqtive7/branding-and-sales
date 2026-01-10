@@ -61,7 +61,7 @@ const MissingLink = () => {
                 color: 'var(--accent-primary)', 
                 fontSize: '14px',
                 fontWeight: '600'
-              }}>Speed to Lead</span>
+              }}>Voice Active</span>
             </div>
             
             <h2 className="display-md" style={{ marginBottom: '24px' }}>
@@ -119,7 +119,7 @@ const MissingLink = () => {
                 marginBottom: '12px',
                 textTransform: 'uppercase',
                 letterSpacing: '1px'
-              }}>✓ The voqtive7 Solution</h4>
+              }}>✓ THE <span style={{ fontSize: '12px' }}>voqtive7</span> SOLUTION</h4>
               <p className="body-md" style={{
                 color: 'var(--text-primary)',
                 lineHeight: '1.8',

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Linkedin, Twitter, Mail, MapPin } from 'lucide-react';
+import { MapPin, Mail } from 'lucide-react';
 
 const Footer = () => {
   return (
@@ -45,50 +45,6 @@ const Footer = () => {
             }}>
               Building revenue engines that combine precision design, AI automation, and human connection to accelerate growth.
             </p>
-            <div style={{ display: 'flex', gap: '12px' }}>
-              <a href="#" className="footer-social-link" style={{
-                width: '40px',
-                height: '40px',
-                borderRadius: '8px',
-                background: 'var(--bg-tertiary)',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                color: 'var(--text-muted)',
-                transition: 'all 0.2s ease',
-                textDecoration: 'none'
-              }}>
-                <Linkedin size={20} />
-              </a>
-              <a href="#" className="footer-social-link" style={{
-                width: '40px',
-                height: '40px',
-                borderRadius: '8px',
-                background: 'var(--bg-tertiary)',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                color: 'var(--text-muted)',
-                transition: 'all 0.2s ease',
-                textDecoration: 'none'
-              }}>
-                <Twitter size={20} />
-              </a>
-              <a href="#" className="footer-social-link" style={{
-                width: '40px',
-                height: '40px',
-                borderRadius: '8px',
-                background: 'var(--bg-tertiary)',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                color: 'var(--text-muted)',
-                transition: 'all 0.2s ease',
-                textDecoration: 'none'
-              }}>
-                <Mail size={20} />
-              </a>
-            </div>
           </div>
 
           {/* Services Column */}

@@ -62,7 +62,7 @@ const ContactForm = () => {
       }}>
         <div className="container">
           <div style={{
-            maxWidth: '600px',
+            maxWidth: '700px',
             margin: '0 auto',
             textAlign: 'center',
             background: 'var(--bg-secondary)',
@@ -88,8 +88,8 @@ const ContactForm = () => {
             <h3 className="h1" style={{ marginBottom: '16px' }}>
               Thank You!
             </h3>
-            <p className="body-lg">
-              We've received your inquiry. Our team will reach out within 24 hours to schedule your growth audit.
+            <p className="body-lg" style={{ lineHeight: '1.8' }}>
+              Our team in Australia is reviewing your digital footprint. Expect a call from one of our <strong style={{ color: 'var(--accent-primary)' }}>Voice Active</strong> specialists within 24 hours to schedule your audit.
             </p>
           </div>
         </div>
