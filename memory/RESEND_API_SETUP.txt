@@ -1,0 +1,19 @@
+═══════════════════════════════════════════════════════════
+  IMPORTANT: RESEND API KEY SETUP REQUIRED
+═══════════════════════════════════════════════════════════
+
+Your contact form is ready but needs a Resend API key to work!
+
+QUICK SETUP (2 minutes):
+1. Visit: https://resend.com (free account, 100 emails/day)
+2. Sign up → Go to API Keys → Create API Key
+3. Copy your key (starts with "re_...")
+4. Edit /app/backend/.env file
+5. Replace: RESEND_API_KEY=re_placeholder_get_from_resend_dashboard
+   With: RESEND_API_KEY=your_actual_key_here
+6. Run: sudo supervisorctl restart backend
+
+That's it! Your contact form will now send emails to info@voqtive7.com
+
+For detailed instructions, see: /app/memory/EMAIL_SETUP_GUIDE.md
+═══════════════════════════════════════════════════════════
