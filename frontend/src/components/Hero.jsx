@@ -48,7 +48,7 @@ const Hero = () => {
           width: '100%',
           height: '100%',
           objectFit: 'cover',
-          opacity: 0.25,
+          opacity: 0.35,
           zIndex: 0
         }}
       >
@@ -62,7 +62,7 @@ const Hero = () => {
         left: 0,
         right: 0,
         bottom: 0,
-        background: 'linear-gradient(135deg, rgba(17, 17, 19, 0.92) 0%, rgba(26, 28, 30, 0.88) 100%)',
+        background: 'linear-gradient(135deg, rgba(17, 17, 19, 0.85) 0%, rgba(26, 28, 30, 0.80) 100%)',
         zIndex: 1
       }} />
 
