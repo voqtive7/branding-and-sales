@@ -100,7 +100,7 @@ const Footer = () => {
               marginBottom: '16px'
             }}>Services</h4>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
-              {['Brand Architecture', 'Web Development', 'AI Automation', 'Call Center', 'Growth Analytics'].map((item) => (
+              {['Brand Vibe', 'Web Development', 'AI Automation', 'Call Center', 'Growth Analytics'].map((item) => (
                 <a key={item} href="#" style={{
                   color: 'var(--text-muted)',
                   fontSize: '14px',
@@ -122,14 +122,26 @@ const Footer = () => {
               marginBottom: '16px'
             }}>Company</h4>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
-              {['About Us', 'Case Studies', 'Careers', 'Contact'].map((item) => (
-                <a key={item} href="#" style={{
+              {[
+                { label: 'About Us', href: '#about' },
+                { label: 'Case Studies', href: '#' },
+                { label: 'Careers', href: '#' },
+                { label: 'Contact', href: '#contact' }
+              ].map((item) => (
+                <a key={item.label} href={item.href} onClick={(e) => {
+                  if (item.href.startsWith('#')) {
+                    e.preventDefault();
+                    const element = document.getElementById(item.href.substring(1));
+                    if (element) element.scrollIntoView({ behavior: 'smooth' });
+                  }
+                }} style={{
                   color: 'var(--text-muted)',
                   fontSize: '14px',
                   textDecoration: 'none',
-                  transition: 'color 0.2s ease'
+                  transition: 'color 0.2s ease',
+                  cursor: 'pointer'
                 }} className="footer-link">
-                  {item}
+                  {item.label}
                 </a>
               ))}
             </div>

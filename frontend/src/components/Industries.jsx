@@ -1,5 +1,5 @@
 import React from 'react';
-import { Building2, Briefcase, Heart, DollarSign, ArrowRight } from 'lucide-react';
+import { Building2, Briefcase, Heart, DollarSign } from 'lucide-react';
 import { industries } from '../data/mockData';
 
 const iconMap = {
@@ -80,17 +80,6 @@ const Industries = () => {
                   color: 'var(--text-muted)',
                   marginBottom: '16px'
                 }}>{industry.description}</p>
-                <div style={{
-                  display: 'flex',
-                  alignItems: 'center',
-                  gap: '8px',
-                  color: 'var(--accent-primary)',
-                  fontSize: '14px',
-                  fontWeight: '600'
-                }}>
-                  Learn More
-                  <ArrowRight size={16} />
-                </div>
               </div>
             );
           })}

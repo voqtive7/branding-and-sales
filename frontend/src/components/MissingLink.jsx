@@ -61,11 +61,11 @@ const MissingLink = () => {
                 color: 'var(--accent-primary)', 
                 fontSize: '14px',
                 fontWeight: '600'
-              }}>The Missing Link</span>
+              }}>Speed to Lead</span>
             </div>
             
             <h2 className="display-md" style={{ marginBottom: '24px' }}>
-              Where Digital Leads Meet <span style={{ color: 'var(--accent-primary)' }}>Human Connection</span>
+              From Digital Interest to <span style={{ color: 'var(--accent-primary)' }}>Closed Revenue</span>
             </h2>
 
             {/* The Problem Section */}

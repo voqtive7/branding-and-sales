@@ -102,7 +102,7 @@ const AboutUs = () => {
                 lineHeight: '1.6',
                 fontStyle: 'italic'
               }}>
-                "We don't get paid until you grow. Your revenue targets become our obsession."
+                "We operate as your growth partner, not a service provider. Every system we build and every strategy we deploy is designed to drive real, measurable growth."
               </p>
             </div>
 

@@ -3,7 +3,7 @@
 export const sevenLayers = [
   {
     id: 1,
-    title: "Brand Architecture",
+    title: "Brand Vibe",
     description: "Visual identity that builds trust.",
     icon: "Sparkles",
     image: "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400&h=300&fit=crop",
