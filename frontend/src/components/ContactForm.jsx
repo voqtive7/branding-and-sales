@@ -1,5 +1,9 @@
 import React, { useState } from 'react';
 import { Send } from 'lucide-react';
+import axios from 'axios';
+
+const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
+const API = `${BACKEND_URL}/api`;
 
 const ContactForm = () => {
   const [formData, setFormData] = useState({
@@ -11,30 +15,43 @@ const ContactForm = () => {
     message: ''
   });
   const [submitted, setSubmitted] = useState(false);
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState('');
 
   const handleChange = (e) => {
     setFormData({
       ...formData,
       [e.target.name]: e.target.value
     });
+    setError(''); // Clear error on input change
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    // Mock submission - will be replaced with actual API call
-    console.log('Form submitted:', formData);
-    setSubmitted(true);
-    setTimeout(() => {
-      setSubmitted(false);
-      setFormData({
-        fullName: '',
-        email: '',
-        phone: '',
-        company: '',
-        industry: '',
-        message: ''
-      });
-    }, 3000);
+    setLoading(true);
+    setError('');
+
+    try {
+      const response = await axios.post(`${API}/contact`, formData);
+      console.log('Form submitted successfully:', response.data);
+      setSubmitted(true);
+      setTimeout(() => {
+        setSubmitted(false);
+        setFormData({
+          fullName: '',
+          email: '',
+          phone: '',
+          company: '',
+          industry: '',
+          message: ''
+        });
+      }, 5000);
+    } catch (err) {
+      console.error('Error submitting form:', err);
+      setError(err.response?.data?.detail || 'Failed to send inquiry. Please try again or email us directly at info@voqtive7.com');
+    } finally {
+      setLoading(false);
+    }
   };
 
   if (submitted) {
