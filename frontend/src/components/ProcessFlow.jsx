@@ -1,15 +1,15 @@
 import React from 'react';
-import { ArrowRight, TrendingUp } from 'lucide-react';
+import { TrendingUp } from 'lucide-react';
 
 const ProcessFlow = () => {
   const stages = [
-    { id: 1, label: 'Awareness', description: 'Multi-channel visibility' },
-    { id: 2, label: 'Lead', description: 'AI-powered capture' },
-    { id: 3, label: 'Conversation', description: 'Human engagement' },
-    { id: 4, label: 'Conversion', description: 'Deal closure' },
-    { id: 5, label: 'Retention', description: 'Automated nurture' },
-    { id: 6, label: 'Insight', description: 'Data-driven decisions' },
-    { id: 7, label: 'Scale', description: 'Revenue multiplication' }
+    { id: 1, label: 'Awareness', angle: 0, color: 'var(--accent-primary)' },
+    { id: 2, label: 'Lead', angle: 51.43, color: 'var(--electric-blue)' },
+    { id: 3, label: 'Conversation', angle: 102.86, color: 'var(--accent-primary)' },
+    { id: 4, label: 'Conversion', angle: 154.29, color: 'var(--electric-blue)' },
+    { id: 5, label: 'Retention', angle: 205.71, color: 'var(--accent-primary)' },
+    { id: 6, label: 'Insight', angle: 257.14, color: 'var(--electric-blue)' },
+    { id: 7, label: 'Scale', angle: 308.57, color: 'var(--accent-primary)' }
   ];
 
   return (
@@ -55,10 +55,10 @@ const ProcessFlow = () => {
             }}>Our Process</span>
           </div>
           <h2 className="display-md" style={{ marginBottom: '16px' }}>
-            From Brand Discovery to <span style={{ color: 'var(--accent-primary)' }}>Revenue Scale</span>
+            The Continuous <span style={{ color: 'var(--accent-primary)' }}>Revenue Engine</span>
           </h2>
           <p className="body-lg" style={{ maxWidth: '700px', margin: '0 auto 48px' }}>
-            We don't just deliver files. We deliver outcomes and revenue growth through our proven systematic approach.
+            Seven stages that fuel each other in a perpetual cycle of growth
           </p>
 
           {/* Brand Story - voqtive7 Explained */}
@@ -226,7 +226,7 @@ const ProcessFlow = () => {
                     fontWeight: '700',
                     fontSize: '18px'
                   }}>✓</div>
-                  <span style={{ color: 'var(--text-secondary)', fontSize: '14px' }}>Proven Framework</span>
+                  <span style={{ color: 'var(--text-secondary)', fontSize: '14px' }}>Proven System</span>
                 </div>
                 <div style={{
                   display: 'flex',
@@ -264,172 +264,179 @@ const ProcessFlow = () => {
                     fontWeight: '700',
                     fontSize: '18px'
                   }}>✓</div>
-                  <span style={{ color: 'var(--text-secondary)', fontSize: '14px' }}>Game-Changing</span>
+                  <span style={{ color: 'var(--text-secondary)', fontSize: '14px' }}>Revenue Focused</span>
                 </div>
               </div>
             </div>
           </div>
         </div>
 
-        {/* Process Flow */}
+        {/* Circular Engine Visualization */}
         <div style={{
+          maxWidth: '700px',
+          margin: '0 auto',
           position: 'relative',
-          maxWidth: '1100px',
-          margin: '0 auto'
+          paddingTop: '80px',
+          paddingBottom: '80px'
         }}>
-          {/* Desktop Flow */}
-          <div className="desktop-flow" style={{
-            display: 'grid',
-            gridTemplateColumns: 'repeat(7, 1fr)',
-            gap: '16px',
-            position: 'relative'
+          {/* Engine Core */}
+          <div style={{
+            position: 'absolute',
+            top: '50%',
+            left: '50%',
+            transform: 'translate(-50%, -50%)',
+            width: '200px',
+            height: '200px',
+            borderRadius: '50%',
+            background: 'linear-gradient(135deg, rgba(218, 255, 1, 0.15) 0%, rgba(0, 157, 255, 0.15) 100%)',
+            border: '3px solid var(--accent-primary)',
+            display: 'flex',
+            flexDirection: 'column',
+            alignItems: 'center',
+            justifyContent: 'center',
+            boxShadow: '0 0 60px rgba(218, 255, 1, 0.3), inset 0 0 40px rgba(218, 255, 1, 0.1)',
+            animation: 'pulse-glow 3s ease-in-out infinite',
+            zIndex: 10
           }}>
-            {/* Connecting Line */}
             <div style={{
-              position: 'absolute',
-              top: '40px',
-              left: '8%',
-              right: '8%',
-              height: '2px',
-              background: 'linear-gradient(90deg, var(--accent-primary), var(--electric-blue))',
-              zIndex: 0
-            }}>
-              <div style={{
-                position: 'absolute',
-                top: '-3px',
-                left: 0,
-                width: '8px',
-                height: '8px',
-                background: 'var(--accent-primary)',
-                borderRadius: '50%',
-                animation: 'flow-animation 3s ease-in-out infinite'
-              }} />
-            </div>
-
-            {stages.map((stage, index) => (
-              <div key={stage.id} style={{
-                position: 'relative',
-                zIndex: 1,
-                animation: `fade-in-up 0.6s ease-out ${index * 0.15}s backwards`
-              }}>
-                {/* Stage Circle */}
-                <div style={{
-                  width: '80px',
-                  height: '80px',
-                  margin: '0 auto 16px',
-                  borderRadius: '50%',
-                  background: 'var(--bg-secondary)',
-                  border: '3px solid var(--accent-primary)',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  fontSize: '24px',
-                  fontWeight: '700',
-                  color: 'var(--accent-primary)',
-                  transition: 'all 0.3s ease',
-                  cursor: 'pointer',
-                  position: 'relative',
-                  boxShadow: '0 0 20px rgba(218, 255, 1, 0.2)'
-                }} className="stage-circle">
-                  {stage.id}
-                  
-                  {/* Pulse effect */}
-                  <div style={{
-                    position: 'absolute',
-                    inset: '-8px',
-                    borderRadius: '50%',
-                    border: '2px solid var(--accent-primary)',
-                    opacity: 0,
-                    animation: `pulse-ring 2s ease-out ${index * 0.3}s infinite`
-                  }} />
-                </div>
-
-                {/* Stage Label */}
-                <div style={{
-                  textAlign: 'center'
-                }}>
-                  <h4 style={{
-                    fontSize: '16px',
-                    fontWeight: '600',
-                    color: 'var(--text-primary)',
-                    marginBottom: '4px'
-                  }}>{stage.label}</h4>
-                  <p style={{
-                    fontSize: '12px',
-                    color: 'var(--text-muted)',
-                    lineHeight: '1.4'
-                  }}>{stage.description}</p>
-                </div>
-
-                {/* Arrow between stages */}
-                {index < stages.length - 1 && (
-                  <div style={{
-                    position: 'absolute',
-                    top: '35px',
-                    right: '-20px',
-                    color: 'var(--accent-primary)',
-                    opacity: 0.6
-                  }}>
-                    <ArrowRight size={24} />
-                  </div>
-                )}
-              </div>
-            ))}
+              fontSize: '48px',
+              fontWeight: '900',
+              color: 'var(--accent-primary)',
+              marginBottom: '8px',
+              textShadow: '0 0 20px rgba(218, 255, 1, 0.5)'
+            }}>voqtive7</div>
+            <div style={{
+              fontSize: '14px',
+              color: 'var(--text-secondary)',
+              textTransform: 'uppercase',
+              letterSpacing: '2px',
+              fontWeight: '600'
+            }}>ENGINE CORE</div>
           </div>
 
-          {/* Mobile Flow */}
-          <div className="mobile-flow" style={{
-            display: 'none',
-            flexDirection: 'column',
-            gap: '24px'
+          {/* Circular Track */}
+          <div style={{
+            position: 'relative',
+            width: '600px',
+            height: '600px',
+            margin: '0 auto'
           }}>
-            {stages.map((stage, index) => (
-              <div key={stage.id} style={{
-                display: 'flex',
-                alignItems: 'center',
-                gap: '20px',
-                animation: `fade-in-up 0.6s ease-out ${index * 0.1}s backwards`
-              }}>
-                <div style={{
-                  width: '64px',
-                  height: '64px',
-                  flexShrink: 0,
-                  borderRadius: '50%',
-                  background: 'var(--bg-secondary)',
-                  border: '3px solid var(--accent-primary)',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  fontSize: '20px',
-                  fontWeight: '700',
-                  color: 'var(--accent-primary)',
-                  boxShadow: '0 0 20px rgba(218, 255, 1, 0.2)'
-                }}>
-                  {stage.id}
-                </div>
-                <div style={{ flex: 1 }}>
-                  <h4 style={{
-                    fontSize: '18px',
-                    fontWeight: '600',
-                    color: 'var(--text-primary)',
-                    marginBottom: '4px'
-                  }}>{stage.label}</h4>
-                  <p style={{
-                    fontSize: '14px',
-                    color: 'var(--text-muted)'
-                  }}>{stage.description}</p>
-                </div>
-                {index < stages.length - 1 && (
+            {/* Rotating ring */}
+            <div style={{
+              position: 'absolute',
+              inset: 0,
+              borderRadius: '50%',
+              border: '2px dashed var(--border-primary)',
+              animation: 'rotate-slow 60s linear infinite',
+              opacity: 0.3
+            }} />
+
+            {/* Stage nodes on the circle */}
+            {stages.map((stage, index) => {
+              const radius = 250;
+              const angleRad = (stage.angle * Math.PI) / 180;
+              const x = radius * Math.cos(angleRad);
+              const y = radius * Math.sin(angleRad);
+
+              return (
+                <div
+                  key={stage.id}
+                  style={{
+                    position: 'absolute',
+                    top: '50%',
+                    left: '50%',
+                    transform: `translate(calc(-50% + ${x}px), calc(-50% + ${y}px))`,
+                    animation: `fade-in-up 0.6s ease-out ${index * 0.1}s backwards`
+                  }}
+                >
+                  {/* Connection line to center */}
                   <div style={{
-                    width: '100%',
-                    marginLeft: '32px',
-                    height: '32px',
-                    borderLeft: '2px solid var(--accent-primary)',
+                    position: 'absolute',
+                    width: '2px',
+                    height: `${radius - 100}px`,
+                    background: `linear-gradient(to top, ${stage.color}, transparent)`,
+                    top: '50%',
+                    left: '50%',
+                    transform: 'translate(-50%, -100%)',
                     opacity: 0.3
                   }} />
-                )}
-              </div>
-            ))}
+
+                  {/* Stage Circle */}
+                  <div style={{
+                    width: '120px',
+                    height: '120px',
+                    borderRadius: '50%',
+                    background: 'var(--bg-secondary)',
+                    border: `3px solid ${stage.color}`,
+                    display: 'flex',
+                    flexDirection: 'column',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    position: 'relative',
+                    cursor: 'pointer',
+                    transition: 'all 0.3s ease',
+                    boxShadow: `0 0 20px ${stage.color}40`
+                  }}
+                  className="stage-node"
+                  >
+                    {/* Stage number */}
+                    <div style={{
+                      fontSize: '32px',
+                      fontWeight: '900',
+                      color: stage.color,
+                      marginBottom: '4px'
+                    }}>{stage.id}</div>
+                    
+                    {/* Stage label */}
+                    <div style={{
+                      fontSize: '13px',
+                      fontWeight: '600',
+                      color: 'var(--text-primary)',
+                      textAlign: 'center',
+                      lineHeight: '1.2'
+                    }}>{stage.label}</div>
+
+                    {/* Pulse ring */}
+                    <div style={{
+                      position: 'absolute',
+                      inset: '-8px',
+                      borderRadius: '50%',
+                      border: `2px solid ${stage.color}`,
+                      opacity: 0,
+                      animation: `pulse-ring 2s ease-out ${index * 0.3}s infinite`
+                    }} />
+                  </div>
+
+                  {/* Arrow to next stage */}
+                  {index < stages.length - 1 && (
+                    <div style={{
+                      position: 'absolute',
+                      top: '50%',
+                      left: '100%',
+                      transform: 'translate(10px, -50%)',
+                      color: stage.color,
+                      fontSize: '24px',
+                      fontWeight: '700',
+                      opacity: 0.6
+                    }}>→</div>
+                  )}
+                </div>
+              );
+            })}
+          </div>
+
+          {/* Bottom label */}
+          <div style={{
+            textAlign: 'center',
+            marginTop: '40px'
+          }}>
+            <p style={{
+              fontSize: '16px',
+              color: 'var(--text-muted)',
+              fontStyle: 'italic'
+            }}>
+              A perpetual cycle where each stage fuels the next, creating unstoppable momentum
+            </p>
           </div>
         </div>
       </div>
@@ -440,27 +447,36 @@ const ProcessFlow = () => {
           50% { opacity: 0.5; transform: translate(-50%, -50%) scale(1.1); }
         }
 
-        @keyframes flow-animation {
-          0% { left: 0; }
-          100% { left: 100%; }
+        @keyframes pulse-glow {
+          0%, 100% { box-shadow: 0 0 60px rgba(218, 255, 1, 0.3), inset 0 0 40px rgba(218, 255, 1, 0.1); }
+          50% { box-shadow: 0 0 80px rgba(218, 255, 1, 0.5), inset 0 0 60px rgba(218, 255, 1, 0.2); }
+        }
+
+        @keyframes rotate-slow {
+          from { transform: rotate(0deg); }
+          to { transform: rotate(360deg); }
         }
 
         @keyframes pulse-ring {
           0% { opacity: 0.6; transform: scale(1); }
-          100% { opacity: 0; transform: scale(1.5); }
+          100% { opacity: 0; transform: scale(1.3); }
         }
 
-        .stage-circle:hover {
+        .stage-node:hover {
           transform: scale(1.1);
-          box-shadow: 0 0 30px rgba(218, 255, 1, 0.4) !important;
+          box-shadow: 0 0 40px var(--accent-primary) !important;
         }
 
-        @media (max-width: 1024px) {
-          .desktop-flow {
-            display: none !important;
+        @media (max-width: 768px) {
+          .stage-node {
+            width: 80px !important;
+            height: 80px !important;
           }
-          .mobile-flow {
-            display: flex !important;
+          .stage-node > div:first-child {
+            font-size: 24px !important;
+          }
+          .stage-node > div:nth-child(2) {
+            font-size: 11px !important;
           }
         }
       `}</style>
