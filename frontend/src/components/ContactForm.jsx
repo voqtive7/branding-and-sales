@@ -324,16 +324,32 @@ const ContactForm = () => {
                 />
               </div>
 
-              <button type="submit" className="btn-primary" style={{
+              <button type="submit" disabled={loading} className="btn-primary" style={{
                 width: '100%',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                gap: '8px'
+                gap: '8px',
+                opacity: loading ? 0.7 : 1,
+                cursor: loading ? 'not-allowed' : 'pointer'
               }}>
-                Submit Inquiry
-                <Send size={18} />
+                {loading ? 'Sending...' : 'Submit Inquiry'}
+                {!loading && <Send size={18} />}
               </button>
+
+              {error && (
+                <div style={{
+                  marginTop: '16px',
+                  padding: '12px',
+                  background: 'rgba(255, 100, 100, 0.1)',
+                  border: '1px solid rgba(255, 100, 100, 0.3)',
+                  borderRadius: '8px',
+                  color: '#ff6b6b',
+                  fontSize: '14px'
+                }}>
+                  {error}
+                </div>
+              )}
             </form>
           </div>
         </div>
