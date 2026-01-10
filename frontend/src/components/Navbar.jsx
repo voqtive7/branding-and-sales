@@ -74,6 +74,15 @@ const Navbar = () => {
             cursor: 'pointer',
             transition: 'color 0.2s ease'
           }}>Framework</button>
+          <button onClick={() => scrollToSection('about')} className="btn-ghost" style={{
+            background: 'transparent',
+            border: 'none',
+            color: 'var(--text-secondary)',
+            fontSize: '16px',
+            fontWeight: '500',
+            cursor: 'pointer',
+            transition: 'color 0.2s ease'
+          }}>About</button>
           <button onClick={() => scrollToSection('industries')} className="btn-ghost" style={{
             background: 'transparent',
             border: 'none',
