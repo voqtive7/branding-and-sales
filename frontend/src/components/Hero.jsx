@@ -227,6 +227,32 @@ export default Hero;
         </div>
       </div>
 
+      {/* Video Control Button */}
+      <button
+        onClick={toggleVideo}
+        style={{
+          position: 'absolute',
+          bottom: '40px',
+          right: '40px',
+          width: '48px',
+          height: '48px',
+          borderRadius: '50%',
+          background: 'rgba(255, 255, 255, 0.1)',
+          backdropFilter: 'blur(10px)',
+          border: '1px solid rgba(255, 255, 255, 0.2)',
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center',
+          cursor: 'pointer',
+          transition: 'all 0.2s ease',
+          zIndex: 100,
+          color: 'white'
+        }}
+        className="video-control"
+      >
+        {isPlaying ? <Pause size={20} /> : <Play size={20} />}
+      </button>
+
       <style>{`
         .video-control:hover {
           background: rgba(255, 255, 255, 0.2);
