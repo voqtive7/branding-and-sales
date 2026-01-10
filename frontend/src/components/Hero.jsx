@@ -187,6 +187,13 @@ const Hero = () => {
           </div>
         </div>
       </div>
+
+      <style>{`
+        .video-control:hover {
+          background: rgba(255, 255, 255, 0.2);
+          border-color: var(--accent-primary);
+        }
+      `}</style>
     </section>
   );
 };
