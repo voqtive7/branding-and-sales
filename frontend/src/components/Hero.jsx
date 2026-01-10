@@ -70,24 +70,27 @@ const Hero = () => {
           width: '100%',
           height: '100%',
           objectFit: 'cover',
-          opacity: 0.5,
+          opacity: 0.25,
           zIndex: 1,
-          filter: 'brightness(0.6) contrast(1.1)'
+          filter: 'brightness(0.4) contrast(1.2)'
         }}
         onLoadedData={() => console.log('Video loaded')}
         onError={(e) => console.error('Video error:', e)}
       >
-        <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" type="video/mp4" />
+        {/* Abstract data visualization - Pexels */}
+        <source src="https://videos.pexels.com/video-files/3141211/3141211-uhd_2560_1440_25fps.mp4" type="video/mp4" />
+        {/* Fallback: Abstract particles */}
+        <source src="https://videos.pexels.com/video-files/5377684/5377684-uhd_2560_1440_25fps.mp4" type="video/mp4" />
       </video>
       
-      {/* Gradient Overlay */}
+      {/* Enhanced Gradient Overlay for better text readability */}
       <div style={{
         position: 'absolute',
         top: 0,
         left: 0,
         right: 0,
         bottom: 0,
-        background: 'linear-gradient(135deg, rgba(17, 17, 19, 0.65) 0%, rgba(26, 28, 30, 0.60) 100%)',
+        background: 'linear-gradient(135deg, rgba(17, 17, 19, 0.88) 0%, rgba(26, 28, 30, 0.85) 100%)',
         zIndex: 2
       }} />
 
