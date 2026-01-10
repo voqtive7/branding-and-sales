@@ -110,7 +110,7 @@ const MissingLink = () => {
               border: '1px solid var(--accent-primary)',
               borderRadius: '12px',
               padding: '24px',
-              marginBottom: '32px'
+              marginBottom: '24px'
             }}>
               <h4 style={{
                 fontSize: '16px',
@@ -122,9 +122,28 @@ const MissingLink = () => {
               }}>✓ The voqtive7 Solution</h4>
               <p className="body-md" style={{
                 color: 'var(--text-primary)',
-                lineHeight: '1.8'
+                lineHeight: '1.8',
+                marginBottom: 0
               }}>
                 We don't just find you a lead; <strong style={{ color: 'var(--accent-primary)' }}>we talk to them</strong>. By combining Digital Marketing with our expert call center operations, you bridge the gap between "Interest" and "Income."
+              </p>
+            </div>
+
+            {/* Global Operations Highlight */}
+            <div style={{
+              background: 'var(--bg-primary)',
+              border: '1px solid rgba(218, 255, 1, 0.5)',
+              borderRadius: '12px',
+              padding: '20px 24px',
+              marginBottom: '32px'
+            }}>
+              <p style={{
+                fontSize: '15px',
+                color: 'var(--text-secondary)',
+                lineHeight: '1.7',
+                margin: 0
+              }}>
+                Our global call center network spans <strong style={{ color: 'var(--accent-primary)' }}>India, Vietnam, and the Philippines</strong>, ensuring professional, multi-lingual, and 24/7 lead maturation for your business.
               </p>
             </div>
 
