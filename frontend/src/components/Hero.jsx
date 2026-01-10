@@ -119,6 +119,18 @@ const Hero = () => {
         {isPlaying ? <Pause size={20} /> : <Play size={20} />}
       </button>
 
+      <style>{`
+        .video-control:hover {
+          background: rgba(255, 255, 255, 0.2);
+          border-color: var(--accent-primary);
+        }
+      `}</style>
+    </section>
+  );
+};
+
+export default Hero;
+
       <div className="container" style={{ position: 'relative', zIndex: 3 }}>
         <div style={{
           display: 'grid',
