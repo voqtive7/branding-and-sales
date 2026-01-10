@@ -25,8 +25,9 @@ const Hero = () => {
   };
 
   React.useEffect(() => {
-    // Force play video on mount
+    // Force play video on mount and slow down for premium feel
     if (videoRef.current) {
+      videoRef.current.playbackRate = 0.75; // Slower, more strategic motion
       videoRef.current.play().catch(err => {
         console.log('Video autoplay prevented:', err);
       });
@@ -70,11 +71,15 @@ const Hero = () => {
           width: '100%',
           height: '100%',
           objectFit: 'cover',
-          opacity: 0.25,
+          opacity: 0.45,
           zIndex: 1,
-          filter: 'brightness(0.4) contrast(1.2)'
+          filter: 'brightness(0.8) contrast(1.3)'
         }}
-        onLoadedData={() => console.log('Video loaded')}
+        onLoadedData={(e) => {
+          console.log('Video loaded');
+          // Slow down playback for premium feel
+          e.target.playbackRate = 0.75;
+        }}
         onError={(e) => console.error('Video error:', e)}
       >
         {/* Abstract data visualization - Pexels */}
@@ -83,14 +88,14 @@ const Hero = () => {
         <source src="https://videos.pexels.com/video-files/5377684/5377684-uhd_2560_1440_25fps.mp4" type="video/mp4" />
       </video>
       
-      {/* Enhanced Gradient Overlay for better text readability */}
+      {/* Semi-dark overlay for text readability */}
       <div style={{
         position: 'absolute',
         top: 0,
         left: 0,
         right: 0,
         bottom: 0,
-        background: 'linear-gradient(135deg, rgba(17, 17, 19, 0.88) 0%, rgba(26, 28, 30, 0.85) 100%)',
+        background: 'linear-gradient(135deg, rgba(17, 17, 19, 0.55) 0%, rgba(26, 28, 30, 0.50) 100%)',
         zIndex: 2
       }} />
 
