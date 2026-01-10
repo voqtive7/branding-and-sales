@@ -63,8 +63,6 @@ const Hero = () => {
         loop
         playsInline
         preload="auto"
-        webkit-playsinline="true"
-        x5-playsinline="true"
         style={{
           position: 'absolute',
           top: 0,
@@ -92,44 +90,6 @@ const Hero = () => {
         background: 'linear-gradient(135deg, rgba(17, 17, 19, 0.65) 0%, rgba(26, 28, 30, 0.60) 100%)',
         zIndex: 2
       }} />
-
-      {/* Video Control Button */}
-      <button
-        onClick={toggleVideo}
-        style={{
-          position: 'absolute',
-          bottom: '40px',
-          right: '40px',
-          width: '48px',
-          height: '48px',
-          borderRadius: '50%',
-          background: 'rgba(255, 255, 255, 0.1)',
-          backdropFilter: 'blur(10px)',
-          border: '1px solid rgba(255, 255, 255, 0.2)',
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'center',
-          cursor: 'pointer',
-          transition: 'all 0.2s ease',
-          zIndex: 10,
-          color: 'white'
-        }}
-        className="video-control"
-      >
-        {isPlaying ? <Pause size={20} /> : <Play size={20} />}
-      </button>
-
-      <style>{`
-        .video-control:hover {
-          background: rgba(255, 255, 255, 0.2);
-          border-color: var(--accent-primary);
-        }
-      `}</style>
-    </section>
-  );
-};
-
-export default Hero;
 
       <div className="container" style={{ position: 'relative', zIndex: 3 }}>
         <div style={{
