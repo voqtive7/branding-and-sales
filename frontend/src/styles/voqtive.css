@@ -259,6 +259,12 @@ body {
   box-shadow: 0 0 20px rgba(218, 255, 1, 0.3);
 }
 
+/* Video control button */
+.video-control:hover {
+  background: rgba(255, 255, 255, 0.2) !important;
+  border-color: var(--accent-primary) !important;
+}
+
 /* Responsive */
 @media (max-width: 768px) {
   .display-lg {
