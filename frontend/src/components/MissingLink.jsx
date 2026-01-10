@@ -1,5 +1,5 @@
 import React from 'react';
-import { Users, Clock, TrendingUp, CheckCircle } from 'lucide-react';
+import { Clock, TrendingUp, CheckCircle, Target, Zap, Shield } from 'lucide-react';
 
 const MissingLink = () => {
   const benefits = [
@@ -9,9 +9,9 @@ const MissingLink = () => {
       description: 'Leads contacted within 5 minutes of capture'
     },
     {
-      icon: Users,
-      title: 'Professional Team',
-      description: 'India-based experts trained in your brand voice'
+      icon: Target,
+      title: 'Expert Team',
+      description: 'Professional specialists trained in your brand voice'
     },
     {
       icon: TrendingUp,
@@ -23,6 +23,12 @@ const MissingLink = () => {
       title: 'Full Integration',
       description: 'Seamless handoff from AI to human touchpoint'
     }
+  ];
+
+  const problems = [
+    { icon: Zap, text: 'Leads die in inbox because business owners are too busy' },
+    { icon: Shield, text: '67% of leads lost due to slow follow-up' },
+    { icon: Target, text: 'Gap between digital interest and actual revenue' }
   ];
 
   return (
@@ -61,25 +67,113 @@ const MissingLink = () => {
             <h2 className="display-md" style={{ marginBottom: '24px' }}>
               Where Digital Leads Meet <span style={{ color: 'var(--accent-primary)' }}>Human Connection</span>
             </h2>
-            
-            <p className="body-lg" style={{ marginBottom: '32px' }}>
-              Most businesses lose 67% of leads due to slow follow-up. Our offshore call center team bridges the gap between AI capture and closed deals with immediate, personalized human touch.
-            </p>
+
+            {/* The Problem Section */}
+            <div style={{
+              background: 'var(--bg-primary)',
+              border: '1px solid rgba(255, 100, 100, 0.3)',
+              borderRadius: '12px',
+              padding: '24px',
+              marginBottom: '24px'
+            }}>
+              <h4 style={{
+                fontSize: '16px',
+                fontWeight: '700',
+                color: '#ff6b6b',
+                marginBottom: '16px',
+                textTransform: 'uppercase',
+                letterSpacing: '1px'
+              }}>⚠️ The Problem</h4>
+              {problems.map((problem, index) => {
+                const Icon = problem.icon;
+                return (
+                  <div key={index} style={{
+                    display: 'flex',
+                    alignItems: 'start',
+                    gap: '12px',
+                    marginBottom: index < problems.length - 1 ? '12px' : '0'
+                  }}>
+                    <Icon size={18} color="#ff6b6b" style={{ marginTop: '2px', flexShrink: 0 }} />
+                    <p style={{
+                      fontSize: '14px',
+                      color: 'var(--text-secondary)',
+                      lineHeight: '1.5'
+                    }}>{problem.text}</p>
+                  </div>
+                );
+              })}
+            </div>
+
+            {/* The Solution */}
+            <div style={{
+              background: 'var(--accent-bg)',
+              border: '1px solid var(--accent-primary)',
+              borderRadius: '12px',
+              padding: '24px',
+              marginBottom: '32px'
+            }}>
+              <h4 style={{
+                fontSize: '16px',
+                fontWeight: '700',
+                color: 'var(--accent-primary)',
+                marginBottom: '12px',
+                textTransform: 'uppercase',
+                letterSpacing: '1px'
+              }}>✓ The voqtive7 Solution</h4>
+              <p className="body-md" style={{
+                color: 'var(--text-primary)',
+                lineHeight: '1.8'
+              }}>
+                We don't just find you a lead; <strong style={{ color: 'var(--accent-primary)' }}>we talk to them</strong>. By combining Digital Marketing with our expert call center operations, you bridge the gap between "Interest" and "Income."
+              </p>
+            </div>
+
+            {/* Speed to Lead Badge */}
+            <div style={{
+              background: 'var(--bg-primary)',
+              border: '2px solid var(--accent-primary)',
+              borderRadius: '12px',
+              padding: '20px 24px',
+              marginBottom: '32px',
+              display: 'inline-block'
+            }}>
+              <div style={{
+                fontSize: '14px',
+                color: 'var(--text-muted)',
+                marginBottom: '4px'
+              }}>Industry Average: 2-48 hours</div>
+              <div style={{
+                fontSize: '32px',
+                fontWeight: '900',
+                color: 'var(--accent-primary)',
+                display: 'flex',
+                alignItems: 'center',
+                gap: '12px'
+              }}>
+                &lt;5 Minutes
+                <span style={{ fontSize: '16px', fontWeight: '600' }}>Speed to Lead</span>
+              </div>
+            </div>
 
             {/* Benefits Grid */}
             <div style={{
               display: 'grid',
               gridTemplateColumns: '1fr 1fr',
-              gap: '24px',
+              gap: '16px',
               marginBottom: '32px'
             }}>
               {benefits.map((benefit, index) => {
                 const Icon = benefit.icon;
                 return (
-                  <div key={index}>
+                  <div key={index} style={{
+                    background: 'var(--bg-primary)',
+                    border: '1px solid var(--border-subtle)',
+                    borderRadius: '12px',
+                    padding: '16px'
+                  }}>
                     <div style={{
-                      width: '40px',
-                      height: '40px',
+                      width: '36px',
+                      height: '36px',
                       borderRadius: '8px',
                       background: 'var(--bg-tertiary)',
                       display: 'flex',
@@ -88,17 +182,18 @@ const MissingLink = () => {
                       marginBottom: '12px',
                       color: 'var(--accent-primary)'
                     }}>
-                      <Icon size={20} />
+                      <Icon size={18} />
                     </div>
                     <h4 style={{
-                      fontSize: '16px',
+                      fontSize: '14px',
                       fontWeight: '600',
                       marginBottom: '4px',
                       color: 'var(--text-primary)'
                     }}>{benefit.title}</h4>
                     <p style={{
-                      fontSize: '14px',
-                      color: 'var(--text-muted)'
+                      fontSize: '12px',
+                      color: 'var(--text-muted)',
+                      lineHeight: '1.4'
                     }}>{benefit.description}</p>
                   </div>
                 );
