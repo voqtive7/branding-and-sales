@@ -1,0 +1,147 @@
+import React from 'react';
+import { ArrowRight, Zap } from 'lucide-react';
+import { stats } from '../data/mockData';
+
+const Hero = () => {
+  const scrollToContact = () => {
+    const element = document.getElementById('contact');
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
+  return (
+    <section style={{
+      minHeight: '100vh',
+      display: 'flex',
+      alignItems: 'center',
+      paddingTop: '100px',
+      paddingBottom: '80px',
+      position: 'relative',
+      overflow: 'hidden'
+    }}>
+      {/* Background Image with Overlay */}
+      <div style={{
+        position: 'absolute',
+        top: 0,
+        left: 0,
+        right: 0,
+        bottom: 0,
+        backgroundImage: 'url(https://images.pexels.com/photos/8728244/pexels-photo-8728244.jpeg)',
+        backgroundSize: 'cover',
+        backgroundPosition: 'center',
+        opacity: 0.15,
+        zIndex: 0
+      }} />
+      
+      {/* Gradient Overlay */}
+      <div style={{
+        position: 'absolute',
+        top: 0,
+        left: 0,
+        right: 0,
+        bottom: 0,
+        background: 'linear-gradient(135deg, rgba(17, 17, 19, 0.95) 0%, rgba(26, 28, 30, 0.85) 100%)',
+        zIndex: 1
+      }} />
+
+      <div className="container" style={{ position: 'relative', zIndex: 2 }}>
+        <div style={{
+          display: 'grid',
+          gridTemplateColumns: '1fr',
+          gap: '48px',
+          alignItems: 'center'
+        }}>
+          {/* Main Content */}
+          <div className="animate-fade-in">
+            {/* Badge */}
+            <div style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '8px',
+              background: 'var(--accent-bg)',
+              border: '1px solid var(--accent-primary)',
+              borderRadius: '20px',
+              padding: '8px 16px',
+              marginBottom: '24px'
+            }}>
+              <Zap size={16} color="var(--accent-primary)" />
+              <span style={{ 
+                color: 'var(--accent-primary)', 
+                fontSize: '14px',
+                fontWeight: '600'
+              }}>Growth-as-a-Service Partner</span>
+            </div>
+
+            {/* Headline */}
+            <h1 className="display-lg" style={{
+              marginBottom: '24px',
+              color: 'var(--text-primary)'
+            }}>
+              We Design, Activate, and Scale <span style={{ color: 'var(--accent-primary)' }}>Revenue Engines</span>
+            </h1>
+
+            {/* Sub-headline */}
+            <p className="body-lg" style={{
+              marginBottom: '40px',
+              maxWidth: '700px',
+              fontSize: '22px',
+              lineHeight: '1.5'
+            }}>
+              Precision Design. Human Connection. Accelerated Growth.
+            </p>
+
+            {/* CTA Buttons */}
+            <div style={{
+              display: 'flex',
+              gap: '16px',
+              flexWrap: 'wrap'
+            }}>
+              <button onClick={scrollToContact} className="btn-primary" style={{
+                display: 'flex',
+                alignItems: 'center',
+                gap: '8px'
+              }}>
+                Book Your Growth Audit
+                <ArrowRight size={20} />
+              </button>
+              <button onClick={() => {
+                const element = document.getElementById('framework');
+                if (element) element.scrollIntoView({ behavior: 'smooth' });
+              }} className="btn-outline">
+                Explore Our Framework
+              </button>
+            </div>
+
+            {/* Stats */}
+            <div style={{
+              display: 'grid',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))',
+              gap: '32px',
+              marginTop: '64px',
+              paddingTop: '48px',
+              borderTop: '1px solid var(--border-subtle)'
+            }}>
+              {stats.map((stat, index) => (
+                <div key={index}>
+                  <div style={{
+                    fontSize: '36px',
+                    fontWeight: '700',
+                    color: 'var(--accent-primary)',
+                    marginBottom: '8px'
+                  }}>{stat.value}</div>
+                  <div style={{
+                    fontSize: '14px',
+                    color: 'var(--text-muted)'
+                  }}>{stat.label}</div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default Hero;
