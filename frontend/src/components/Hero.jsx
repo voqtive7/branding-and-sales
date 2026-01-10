@@ -41,6 +41,7 @@ const Hero = () => {
         muted
         loop
         playsInline
+        preload="auto"
         style={{
           position: 'absolute',
           top: 0,
@@ -48,11 +49,11 @@ const Hero = () => {
           width: '100%',
           height: '100%',
           objectFit: 'cover',
-          opacity: 0.4,
-          zIndex: 0
+          opacity: 0.45,
+          zIndex: 0,
+          filter: 'brightness(0.7)'
         }}
       >
-        <source src="https://assets.mixkit.co/videos/preview/mixkit-businesswoman-working-at-a-modern-office-26-large.mp4" type="video/mp4" />
         <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" type="video/mp4" />
       </video>
       
@@ -63,7 +64,7 @@ const Hero = () => {
         left: 0,
         right: 0,
         bottom: 0,
-        background: 'linear-gradient(135deg, rgba(17, 17, 19, 0.75) 0%, rgba(26, 28, 30, 0.70) 100%)',
+        background: 'linear-gradient(135deg, rgba(17, 17, 19, 0.70) 0%, rgba(26, 28, 30, 0.65) 100%)',
         zIndex: 1
       }} />
 
