@@ -143,6 +143,15 @@ const Navbar = () => {
               textAlign: 'left',
               cursor: 'pointer'
             }}>Framework</button>
+            <button onClick={() => scrollToSection('about')} style={{
+              background: 'transparent',
+              border: 'none',
+              color: 'var(--text-secondary)',
+              fontSize: '16px',
+              padding: '12px',
+              textAlign: 'left',
+              cursor: 'pointer'
+            }}>About</button>
             <button onClick={() => scrollToSection('industries')} style={{
               background: 'transparent',
               border: 'none',
