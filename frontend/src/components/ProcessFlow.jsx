@@ -57,9 +57,218 @@ const ProcessFlow = () => {
           <h2 className="display-md" style={{ marginBottom: '16px' }}>
             From Brand Discovery to <span style={{ color: 'var(--accent-primary)' }}>Revenue Scale</span>
           </h2>
-          <p className="body-lg" style={{ maxWidth: '700px', margin: '0 auto' }}>
+          <p className="body-lg" style={{ maxWidth: '700px', margin: '0 auto 48px' }}>
             We don't just deliver files. We deliver outcomes and revenue growth through our proven systematic approach.
           </p>
+
+          {/* Brand Story - voqtive7 Explained */}
+          <div style={{
+            maxWidth: '900px',
+            margin: '0 auto',
+            background: 'var(--bg-secondary)',
+            border: '2px solid var(--accent-primary)',
+            borderRadius: '20px',
+            padding: '48px',
+            position: 'relative',
+            overflow: 'hidden'
+          }}>
+            {/* Decorative glow */}
+            <div style={{
+              position: 'absolute',
+              top: '-50%',
+              right: '-20%',
+              width: '400px',
+              height: '400px',
+              background: 'radial-gradient(circle, rgba(218, 255, 1, 0.1) 0%, transparent 70%)',
+              borderRadius: '50%',
+              filter: 'blur(40px)'
+            }} />
+
+            <div style={{ position: 'relative', zIndex: 2 }}>
+              {/* Brand Formula */}
+              <div style={{
+                display: 'flex',
+                justifyContent: 'center',
+                alignItems: 'center',
+                gap: '16px',
+                marginBottom: '32px',
+                flexWrap: 'wrap'
+              }}>
+                <div style={{
+                  background: 'var(--bg-tertiary)',
+                  border: '1px solid var(--border-subtle)',
+                  borderRadius: '12px',
+                  padding: '16px 24px',
+                  textAlign: 'center'
+                }}>
+                  <div style={{
+                    fontSize: '28px',
+                    fontWeight: '700',
+                    color: 'var(--accent-primary)',
+                    marginBottom: '4px'
+                  }}>voice</div>
+                  <div style={{
+                    fontSize: '12px',
+                    color: 'var(--text-muted)',
+                    textTransform: 'uppercase',
+                    letterSpacing: '1px'
+                  }}>Human Connection</div>
+                </div>
+
+                <div style={{
+                  fontSize: '32px',
+                  color: 'var(--accent-primary)',
+                  fontWeight: '700'
+                }}>+</div>
+
+                <div style={{
+                  background: 'var(--bg-tertiary)',
+                  border: '1px solid var(--border-subtle)',
+                  borderRadius: '12px',
+                  padding: '16px 24px',
+                  textAlign: 'center'
+                }}>
+                  <div style={{
+                    fontSize: '28px',
+                    fontWeight: '700',
+                    color: 'var(--electric-blue)',
+                    marginBottom: '4px'
+                  }}>active</div>
+                  <div style={{
+                    fontSize: '12px',
+                    color: 'var(--text-muted)',
+                    textTransform: 'uppercase',
+                    letterSpacing: '1px'
+                  }}>Immediate Action</div>
+                </div>
+
+                <div style={{
+                  fontSize: '32px',
+                  color: 'var(--accent-primary)',
+                  fontWeight: '700'
+                }}>+</div>
+
+                <div style={{
+                  background: 'var(--bg-tertiary)',
+                  border: '1px solid var(--border-subtle)',
+                  borderRadius: '12px',
+                  padding: '16px 24px',
+                  textAlign: 'center'
+                }}>
+                  <div style={{
+                    fontSize: '28px',
+                    fontWeight: '700',
+                    color: 'var(--accent-primary)',
+                    marginBottom: '4px'
+                  }}>7</div>
+                  <div style={{
+                    fontSize: '12px',
+                    color: 'var(--text-muted)',
+                    textTransform: 'uppercase',
+                    letterSpacing: '1px'
+                  }}>Layer Framework</div>
+                </div>
+
+                <div style={{
+                  fontSize: '32px',
+                  color: 'var(--text-muted)',
+                  fontWeight: '300'
+                }}>=</div>
+
+                <div style={{
+                  background: 'linear-gradient(135deg, var(--accent-primary) 0%, var(--electric-blue) 100%)',
+                  borderRadius: '12px',
+                  padding: '20px 32px',
+                  textAlign: 'center',
+                  boxShadow: '0 8px 32px rgba(218, 255, 1, 0.3)'
+                }}>
+                  <div style={{
+                    fontSize: '36px',
+                    fontWeight: '900',
+                    color: 'var(--bg-primary)',
+                    letterSpacing: '-1px'
+                  }}>voqtive7</div>
+                </div>
+              </div>
+
+              {/* Description */}
+              <p style={{
+                fontSize: '18px',
+                lineHeight: '1.8',
+                color: 'var(--text-secondary)',
+                textAlign: 'center',
+                marginBottom: '24px'
+              }}>
+                Our name tells our story: <strong style={{ color: 'var(--accent-primary)' }}>voice</strong> represents human connection, <strong style={{ color: 'var(--electric-blue)' }}>active</strong> means immediate action, and <strong style={{ color: 'var(--accent-primary)' }}>7</strong> embodies our complete framework that transforms leads into revenue.
+              </p>
+
+              {/* Proven Badge */}
+              <div style={{
+                display: 'flex',
+                justifyContent: 'center',
+                gap: '32px',
+                flexWrap: 'wrap'
+              }}>
+                <div style={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '8px'
+                }}>
+                  <div style={{
+                    width: '32px',
+                    height: '32px',
+                    borderRadius: '50%',
+                    background: 'var(--accent-bg)',
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    color: 'var(--accent-primary)',
+                    fontWeight: '700',
+                    fontSize: '18px'
+                  }}>✓</div>
+                  <span style={{ color: 'var(--text-secondary)', fontSize: '14px' }}>Proven Framework</span>
+                </div>
+                <div style={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '8px'
+                }}>
+                  <div style={{
+                    width: '32px',
+                    height: '32px',
+                    borderRadius: '50%',
+                    background: 'var(--accent-bg)',
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    color: 'var(--accent-primary)',
+                    fontWeight: '700',
+                    fontSize: '18px'
+                  }}>✓</div>
+                  <span style={{ color: 'var(--text-secondary)', fontSize: '14px' }}>Results-Driven</span>
+                </div>
+                <div style={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '8px'
+                }}>
+                  <div style={{
+                    width: '32px',
+                    height: '32px',
+                    borderRadius: '50%',
+                    background: 'var(--accent-bg)',
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    color: 'var(--accent-primary)',
+                    fontWeight: '700',
+                    fontSize: '18px'
+                  }}>✓</div>
+                  <span style={{ color: 'var(--text-secondary)', fontSize: '14px' }}>Game-Changing</span>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
 
         {/* Process Flow */}
