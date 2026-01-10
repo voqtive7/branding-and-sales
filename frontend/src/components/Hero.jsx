@@ -24,6 +24,15 @@ const Hero = () => {
     }
   };
 
+  React.useEffect(() => {
+    // Force play video on mount
+    if (videoRef.current) {
+      videoRef.current.play().catch(err => {
+        console.log('Video autoplay prevented:', err);
+      });
+    }
+  }, []);
+
   return (
     <section style={{
       minHeight: '100vh',
@@ -34,6 +43,18 @@ const Hero = () => {
       position: 'relative',
       overflow: 'hidden'
     }}>
+      {/* Animated Background Gradient (Fallback) */}
+      <div style={{
+        position: 'absolute',
+        top: 0,
+        left: 0,
+        width: '100%',
+        height: '100%',
+        background: 'radial-gradient(circle at 20% 50%, rgba(0, 157, 255, 0.15) 0%, transparent 50%), radial-gradient(circle at 80% 80%, rgba(218, 255, 1, 0.1) 0%, transparent 50%)',
+        animation: 'gradient-shift 15s ease infinite',
+        zIndex: 0
+      }} />
+      
       {/* Hero Video Background */}
       <video
         ref={videoRef}
@@ -42,6 +63,8 @@ const Hero = () => {
         loop
         playsInline
         preload="auto"
+        webkit-playsinline="true"
+        x5-playsinline="true"
         style={{
           position: 'absolute',
           top: 0,
@@ -49,10 +72,12 @@ const Hero = () => {
           width: '100%',
           height: '100%',
           objectFit: 'cover',
-          opacity: 0.45,
-          zIndex: 0,
-          filter: 'brightness(0.7)'
+          opacity: 0.5,
+          zIndex: 1,
+          filter: 'brightness(0.6) contrast(1.1)'
         }}
+        onLoadedData={() => console.log('Video loaded')}
+        onError={(e) => console.error('Video error:', e)}
       >
         <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" type="video/mp4" />
       </video>
@@ -64,8 +89,8 @@ const Hero = () => {
         left: 0,
         right: 0,
         bottom: 0,
-        background: 'linear-gradient(135deg, rgba(17, 17, 19, 0.70) 0%, rgba(26, 28, 30, 0.65) 100%)',
-        zIndex: 1
+        background: 'linear-gradient(135deg, rgba(17, 17, 19, 0.65) 0%, rgba(26, 28, 30, 0.60) 100%)',
+        zIndex: 2
       }} />
 
       {/* Video Control Button */}
@@ -94,7 +119,7 @@ const Hero = () => {
         {isPlaying ? <Pause size={20} /> : <Play size={20} />}
       </button>
 
-      <div className="container" style={{ position: 'relative', zIndex: 2 }}>
+      <div className="container" style={{ position: 'relative', zIndex: 3 }}>
         <div style={{
           display: 'grid',
           gridTemplateColumns: '1fr',
