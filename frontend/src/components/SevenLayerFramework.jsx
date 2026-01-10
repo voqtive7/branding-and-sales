@@ -153,6 +153,15 @@ const SevenLayerFramework = () => {
           })}
         </div>
       </div>
+
+      <style>{`
+        .layer-image {
+          transition: transform 0.3s ease;
+        }
+        .feature-card:hover .layer-image {
+          transform: scale(1.05);
+        }
+      `}</style>
     </section>
   );
 };
