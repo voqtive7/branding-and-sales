@@ -6,6 +6,7 @@ export const sevenLayers = [
     title: "Brand Architecture",
     description: "Visual identity that builds trust.",
     icon: "Sparkles",
+    image: "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400&h=300&fit=crop",
     details: "We craft compelling brand identities that resonate with your target audience and establish market authority."
   },
   {
@@ -13,6 +14,7 @@ export const sevenLayers = [
     title: "Conversion-Ready Web/App",
     description: "Your high-speed digital storefront.",
     icon: "Zap",
+    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop",
     details: "Lightning-fast, conversion-optimized web and mobile experiences designed to turn visitors into customers."
   },
   {
@@ -20,6 +22,7 @@ export const sevenLayers = [
     title: "Omni-Channel Awareness",
     description: "SEO, Ads, and Social Buzz.",
     icon: "Radio",
+    image: "https://images.unsplash.com/photo-1533750349088-cd871a92f312?w=400&h=300&fit=crop",
     details: "Multi-channel marketing strategies that amplify your reach across search engines, paid ads, and social platforms."
   },
   {
@@ -27,20 +30,23 @@ export const sevenLayers = [
     title: "AI-Capture",
     description: "24/7 automated lead engagement.",
     icon: "Bot",
+    image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=400&h=300&fit=crop",
     details: "Intelligent AI systems that engage, qualify, and nurture leads around the clock without human intervention."
   },
   {
     id: 5,
     title: "Human Conversion",
-    description: "Our offshore call center matures leads instantly.",
+    description: "Our expert call center matures leads instantly.",
     icon: "Headphones",
-    details: "India-based professional call center team that transforms digital leads into closed deals with human touch."
+    image: "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=400&h=300&fit=crop",
+    details: "Professional call center team that transforms digital leads into closed deals with human touch."
   },
   {
     id: 6,
     title: "Nurture Automation",
     description: "Keeping your brand top-of-mind.",
     icon: "RefreshCw",
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=300&fit=crop",
     details: "Automated follow-up sequences and personalized touchpoints that maintain engagement until conversion."
   },
   {
@@ -48,6 +54,7 @@ export const sevenLayers = [
     title: "Growth Analytics",
     description: "Data-backed ROI scaling.",
     icon: "TrendingUp",
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=300&fit=crop",
     details: "Comprehensive analytics and insights that drive intelligent decisions and maximize return on investment."
   }
 ];
