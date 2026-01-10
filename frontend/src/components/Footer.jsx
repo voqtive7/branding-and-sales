@@ -163,7 +163,7 @@ const Footer = () => {
                 fontSize: '14px'
               }}>
                 <Mail size={16} style={{ marginTop: '2px', flexShrink: 0 }} />
-                <span>hello@voqtive7.com</span>
+                <span>info@voqtive7.com</span>
               </div>
               <div style={{
                 display: 'flex',
@@ -172,7 +172,7 @@ const Footer = () => {
                 fontSize: '14px'
               }}>
                 <MapPin size={16} style={{ marginTop: '2px', flexShrink: 0 }} />
-                <span>Global Operations<br/>India & USA</span>
+                <span>Strategically Led from Australia. Powered by Global Execution.<br/>Operations in: Australia | USA | India | Vietnam | Philippines<br/>24/7 Managed Growth & Revenue Engines</span>
               </div>
             </div>
           </div>
