@@ -58,57 +58,96 @@ const SevenLayerFramework = () => {
             const Icon = iconMap[layer.icon];
             return (
               <div key={layer.id} className="feature-card" style={{
-                animation: `fade-in-up 0.6s ease-out ${index * 0.1}s backwards`
+                animation: `fade-in-up 0.6s ease-out ${index * 0.1}s backwards`,
+                padding: 0,
+                overflow: 'hidden'
               }}>
-                {/* Layer Number */}
+                {/* Layer Image */}
                 <div style={{
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'space-between',
-                  marginBottom: '20px'
+                  position: 'relative',
+                  height: '180px',
+                  overflow: 'hidden'
                 }}>
+                  <img 
+                    src={layer.image} 
+                    alt={layer.title}
+                    style={{
+                      width: '100%',
+                      height: '100%',
+                      objectFit: 'cover',
+                      transition: 'transform 0.3s ease'
+                    }}
+                    className="layer-image"
+                  />
                   <div style={{
+                    position: 'absolute',
+                    top: 0,
+                    left: 0,
+                    right: 0,
+                    bottom: 0,
+                    background: 'linear-gradient(180deg, transparent 0%, rgba(17, 17, 19, 0.9) 100%)'
+                  }} />
+                  
+                  {/* Layer Number Badge */}
+                  <div style={{
+                    position: 'absolute',
+                    top: '16px',
+                    left: '16px',
                     width: '48px',
                     height: '48px',
                     borderRadius: '12px',
-                    background: 'var(--accent-bg)',
+                    background: 'rgba(218, 255, 1, 0.95)',
+                    backdropFilter: 'blur(8px)',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
-                    color: 'var(--accent-primary)',
+                    color: 'var(--bg-primary)',
                     fontSize: '20px',
-                    fontWeight: '700'
+                    fontWeight: '900',
+                    boxShadow: '0 4px 12px rgba(218, 255, 1, 0.3)'
                   }}>
                     {layer.id}
                   </div>
+
+                  {/* Icon Badge */}
                   <div style={{
+                    position: 'absolute',
+                    top: '16px',
+                    right: '16px',
                     width: '48px',
                     height: '48px',
                     borderRadius: '12px',
-                    background: 'var(--bg-tertiary)',
+                    background: 'rgba(26, 28, 30, 0.95)',
+                    backdropFilter: 'blur(8px)',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
-                    color: 'var(--text-primary)'
+                    border: '1px solid var(--border-subtle)',
+                    color: 'var(--accent-primary)'
                   }}>
                     <Icon size={24} />
                   </div>
                 </div>
 
                 {/* Layer Content */}
-                <h3 className="h2" style={{ 
-                  marginBottom: '12px',
-                  color: 'var(--text-primary)'
-                }}>{layer.title}</h3>
-                <p style={{
-                  color: 'var(--accent-primary)',
-                  fontSize: '16px',
-                  fontWeight: '600',
-                  marginBottom: '16px'
-                }}>{layer.description}</p>
-                <p className="body-md" style={{
-                  color: 'var(--text-muted)'
-                }}>{layer.details}</p>
+                <div style={{ padding: '24px' }}>
+                  <h3 className="h2" style={{ 
+                    marginBottom: '8px',
+                    color: 'var(--text-primary)',
+                    fontSize: '20px'
+                  }}>{layer.title}</h3>
+                  <p style={{
+                    color: 'var(--accent-primary)',
+                    fontSize: '14px',
+                    fontWeight: '600',
+                    marginBottom: '12px'
+                  }}>{layer.description}</p>
+                  <p className="body-md" style={{
+                    color: 'var(--text-muted)',
+                    fontSize: '14px',
+                    lineHeight: '1.6'
+                  }}>{layer.details}</p>
+                </div>
               </div>
             );
           })}
