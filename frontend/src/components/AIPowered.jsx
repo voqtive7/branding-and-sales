@@ -27,7 +27,7 @@ const AIPowered = () => {
 
   return (
     <section id="ai-powered" style={{
-      padding: '120px 0',
+      padding: '80px 0',
       background: 'var(--bg-primary)',
       position: 'relative'
     }}>

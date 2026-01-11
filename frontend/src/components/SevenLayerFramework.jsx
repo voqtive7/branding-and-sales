@@ -15,7 +15,7 @@ const iconMap = {
 const SevenLayerFramework = () => {
   return (
     <section id="framework" style={{
-      padding: '120px 0',
+      padding: '80px 0',
       background: 'var(--bg-primary)'
     }}>
       <div className="container">
@@ -38,13 +38,22 @@ const SevenLayerFramework = () => {
               color: 'var(--accent-primary)', 
               fontSize: '14px',
               fontWeight: '600'
-            }}>The Complete Framework</span>
+            }}>The Services Framework</span>
           </div>
           <h2 className="display-md" style={{ marginBottom: '16px' }}>
-            The 7-Layer <span style={{ color: 'var(--accent-primary)' }}>Revenue Engine</span>
+            The 7-Layer <span style={{ color: 'var(--accent-primary)' }}>Capability Stack</span>
           </h2>
-          <p className="body-lg" style={{ maxWidth: '700px', margin: '0 auto' }}>
-            Each layer compounds upon the last, building unstoppable growth momentum
+          <p className="body-lg" style={{ maxWidth: '700px', margin: '0 auto 24px' }}>
+            Each service layer compounds upon the last, building your complete revenue infrastructure
+          </p>
+          <p style={{
+            fontSize: '15px',
+            color: 'var(--text-muted)',
+            fontStyle: 'italic',
+            maxWidth: '600px',
+            margin: '0 auto'
+          }}>
+            Unlike the circular <strong>Process</strong> (what happens), these are the <strong>Services</strong> (what we build)
           </p>
         </div>
 

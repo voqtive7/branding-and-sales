@@ -14,7 +14,7 @@ const ProcessFlow = () => {
 
   return (
     <section style={{
-      padding: '120px 0',
+      padding: '80px 0',
       background: 'var(--bg-primary)',
       position: 'relative',
       overflow: 'hidden'
@@ -273,58 +273,64 @@ const ProcessFlow = () => {
 
         {/* Circular Engine Visualization */}
         <div style={{
-          maxWidth: '700px',
+          maxWidth: '800px',
           margin: '0 auto',
           position: 'relative',
-          paddingTop: '80px',
-          paddingBottom: '80px'
+          paddingTop: '60px',
+          paddingBottom: '60px'
         }}>
-          {/* Engine Core */}
-          <div style={{
-            position: 'absolute',
-            top: '50%',
-            left: '50%',
-            transform: 'translate(-50%, -50%)',
-            width: '200px',
-            height: '200px',
-            borderRadius: '50%',
-            background: 'linear-gradient(135deg, rgba(218, 255, 1, 0.15) 0%, rgba(0, 157, 255, 0.15) 100%)',
-            border: '3px solid var(--accent-primary)',
-            display: 'flex',
-            flexDirection: 'column',
-            alignItems: 'center',
-            justifyContent: 'center',
-            boxShadow: '0 0 60px rgba(218, 255, 1, 0.3), inset 0 0 40px rgba(218, 255, 1, 0.1)',
-            animation: 'pulse-glow 3s ease-in-out infinite',
-            zIndex: 10
-          }}>
-            <div style={{
-              fontSize: '48px',
-              fontWeight: '900',
-              color: 'var(--accent-primary)',
-              marginBottom: '8px',
-              textShadow: '0 0 20px rgba(218, 255, 1, 0.5)'
-            }}>voqtive7</div>
-            <div style={{
-              fontSize: '14px',
-              color: 'var(--text-secondary)',
-              textTransform: 'uppercase',
-              letterSpacing: '2px',
-              fontWeight: '600'
-            }}>ENGINE CORE</div>
-          </div>
-
-          {/* Circular Track */}
+          {/* Container for proper centering */}
           <div style={{
             position: 'relative',
-            width: '600px',
-            height: '600px',
+            width: '700px',
+            height: '700px',
             margin: '0 auto'
           }}>
+            {/* Engine Core - Absolutely centered */}
+            <div style={{
+              position: 'absolute',
+              top: '50%',
+              left: '50%',
+              transform: 'translate(-50%, -50%)',
+              width: '200px',
+              height: '200px',
+              borderRadius: '50%',
+              background: 'linear-gradient(135deg, rgba(218, 255, 1, 0.15) 0%, rgba(0, 157, 255, 0.15) 100%)',
+              border: '3px solid var(--accent-primary)',
+              display: 'flex',
+              flexDirection: 'column',
+              alignItems: 'center',
+              justifyContent: 'center',
+              boxShadow: '0 0 60px rgba(218, 255, 1, 0.3), inset 0 0 40px rgba(218, 255, 1, 0.1)',
+              animation: 'pulse-glow 3s ease-in-out infinite',
+              zIndex: 10
+            }}>
+              <div style={{
+                fontSize: '42px',
+                fontWeight: '900',
+                color: 'var(--accent-primary)',
+                marginBottom: '4px',
+                textShadow: '0 0 20px rgba(218, 255, 1, 0.5)',
+                textAlign: 'center',
+                lineHeight: '1'
+              }}>voqtive7</div>
+              <div style={{
+                fontSize: '12px',
+                color: 'var(--text-secondary)',
+                textTransform: 'uppercase',
+                letterSpacing: '2px',
+                fontWeight: '600'
+              }}>ENGINE</div>
+            </div>
+
             {/* Rotating ring */}
             <div style={{
               position: 'absolute',
-              inset: 0,
+              top: '50%',
+              left: '50%',
+              width: '600px',
+              height: '600px',
+              transform: 'translate(-50%, -50%)',
               borderRadius: '50%',
               border: '2px dashed var(--border-primary)',
               animation: 'rotate-slow 60s linear infinite',
@@ -333,7 +339,7 @@ const ProcessFlow = () => {
 
             {/* Stage nodes on the circle */}
             {stages.map((stage, index) => {
-              const radius = 250;
+              const radius = 280;
               const angleRad = (stage.angle * Math.PI) / 180;
               const x = radius * Math.cos(angleRad);
               const y = radius * Math.sin(angleRad);
@@ -349,22 +355,10 @@ const ProcessFlow = () => {
                     animation: `fade-in-up 0.6s ease-out ${index * 0.1}s backwards`
                   }}
                 >
-                  {/* Connection line to center */}
-                  <div style={{
-                    position: 'absolute',
-                    width: '2px',
-                    height: `${radius - 100}px`,
-                    background: `linear-gradient(to top, ${stage.color}, transparent)`,
-                    top: '50%',
-                    left: '50%',
-                    transform: 'translate(-50%, -100%)',
-                    opacity: 0.3
-                  }} />
-
                   {/* Stage Circle */}
                   <div style={{
-                    width: '120px',
-                    height: '120px',
+                    width: '110px',
+                    height: '110px',
                     borderRadius: '50%',
                     background: 'var(--bg-secondary)',
                     border: `3px solid ${stage.color}`,
@@ -381,19 +375,20 @@ const ProcessFlow = () => {
                   >
                     {/* Stage number */}
                     <div style={{
-                      fontSize: '32px',
+                      fontSize: '28px',
                       fontWeight: '900',
                       color: stage.color,
-                      marginBottom: '4px'
+                      marginBottom: '2px'
                     }}>{stage.id}</div>
                     
                     {/* Stage label */}
                     <div style={{
-                      fontSize: '13px',
+                      fontSize: '12px',
                       fontWeight: '600',
                       color: 'var(--text-primary)',
                       textAlign: 'center',
-                      lineHeight: '1.2'
+                      lineHeight: '1.2',
+                      padding: '0 8px'
                     }}>{stage.label}</div>
 
                     {/* Pulse ring */}
@@ -406,20 +401,6 @@ const ProcessFlow = () => {
                       animation: `pulse-ring 2s ease-out ${index * 0.3}s infinite`
                     }} />
                   </div>
-
-                  {/* Arrow to next stage */}
-                  {index < stages.length - 1 && (
-                    <div style={{
-                      position: 'absolute',
-                      top: '50%',
-                      left: '100%',
-                      transform: 'translate(10px, -50%)',
-                      color: stage.color,
-                      fontSize: '24px',
-                      fontWeight: '700',
-                      opacity: 0.6
-                    }}>→</div>
-                  )}
                 </div>
               );
             })}

@@ -99,7 +99,7 @@ const ContactForm = () => {
 
   return (
     <section id="contact" style={{
-      padding: '120px 0',
+      padding: '80px 0',
       background: 'var(--bg-primary)'
     }}>
       <div className="container">

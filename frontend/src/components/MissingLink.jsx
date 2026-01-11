@@ -33,7 +33,7 @@ const MissingLink = () => {
 
   return (
     <section id="missing-link" style={{
-      padding: '120px 0',
+      padding: '80px 0',
       background: 'var(--bg-secondary)',
       position: 'relative',
       overflow: 'hidden'
