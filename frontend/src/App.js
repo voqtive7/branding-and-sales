@@ -3,6 +3,7 @@ import "./App.css";
 import "./styles/voqtive.css";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
+import Services from "./components/Services";
 import ProcessFlow from "./components/ProcessFlow";
 import SevenLayerFramework from "./components/SevenLayerFramework";
 import MissingLink from "./components/MissingLink";
@@ -17,6 +18,7 @@ function App() {
     <div className="App">
       <Navbar />
       <Hero />
+      <Services />
       <ProcessFlow />
       <SevenLayerFramework />
       <MissingLink />
