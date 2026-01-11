@@ -128,7 +128,7 @@ const Footer = () => {
                 fontSize: '14px'
               }}>
                 <MapPin size={16} style={{ marginTop: '2px', flexShrink: 0 }} />
-                <span>Strategically Led from Australia & UK. Powered by Global Execution.<br/>Operations in: Australia | UK | USA | India | Vietnam | Philippines<br/>24/7 Managed Growth & Revenue Engines</span>
+                <span>Strategically Led from Australia. Powered by Global Execution.<br/>Operations in: Australia | UK | USA | India | Vietnam | Philippines<br/>24/7 Managed Growth & Revenue Engines</span>
               </div>
             </div>
           </div>
