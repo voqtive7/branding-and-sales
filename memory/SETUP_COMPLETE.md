@@ -65,7 +65,7 @@ Professional HTML email with:
 ## Quick Test
 
 ### Test the Contact Form:
-1. Go to your website: https://revenue-engine-39.preview.emergentagent.com
+1. Go to your website: https://voqtive-hub.preview.emergentagent.com
 2. Scroll to "Book Your Growth Audit"
 3. Fill out the form
 4. Click "Submit Inquiry"
@@ -90,7 +90,7 @@ RECIPIENT_EMAIL=parthsarthisharma41@gmail.com
 
 ### API Endpoint
 ```
-POST https://revenue-engine-39.preview.emergentagent.com/api/contact
+POST https://voqtive-hub.preview.emergentagent.com/api/contact
 
 Body:
 {
@@ -160,4 +160,4 @@ Response:
 
 **Status**: 🟢 All systems operational
 **Last Updated**: January 10, 2026
-**Website URL**: https://revenue-engine-39.preview.emergentagent.com
+**Website URL**: https://voqtive-hub.preview.emergentagent.com

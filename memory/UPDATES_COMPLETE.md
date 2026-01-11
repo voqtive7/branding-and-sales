@@ -77,7 +77,7 @@ All changes verified via screenshots:
 
 ## Current Website Status
 
-**URL**: https://revenue-engine-39.preview.emergentagent.com
+**URL**: https://voqtive-hub.preview.emergentagent.com
 
 **All Features Working**:
 - ✓ Hero video background with controls

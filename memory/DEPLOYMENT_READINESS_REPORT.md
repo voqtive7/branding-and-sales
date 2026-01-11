@@ -31,7 +31,7 @@ The voqtive7 website has been thoroughly tested and is **production-ready** for 
 - ✅ RECIPIENT_EMAIL: parthsarthisharma41@gmail.com
 
 **Frontend (.env)**:
-- ✅ REACT_APP_BACKEND_URL: https://revenue-engine-39.preview.emergentagent.com
+- ✅ REACT_APP_BACKEND_URL: https://voqtive-hub.preview.emergentagent.com
 - ✅ WDS_SOCKET_PORT: 443
 - ✅ ENABLE_HEALTH_CHECK: false
 
