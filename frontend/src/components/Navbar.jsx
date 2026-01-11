@@ -29,8 +29,21 @@ const Navbar = () => {
         justifyContent: 'space-between',
         alignItems: 'center'
       }}>
-        {/* Logo */}
-        <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
+        {/* Logo - Clickable to scroll to top */}
+        <a 
+          href="#"
+          onClick={(e) => {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          }}
+          style={{ 
+            display: 'flex', 
+            alignItems: 'center', 
+            gap: '12px',
+            textDecoration: 'none',
+            cursor: 'pointer'
+          }}
+        >
           <div style={{
             background: 'var(--accent-primary)',
             width: '40px',
@@ -48,7 +61,7 @@ const Navbar = () => {
             fontWeight: '700',
             color: 'var(--text-primary)'
           }}>voqtive7</span>
-        </div>
+        </a>
 
         {/* Desktop Menu */}
         <div style={{
