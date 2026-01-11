@@ -59,9 +59,9 @@ const Hero = () => {
           width: '100%',
           height: '100%',
           objectFit: 'cover',
-          opacity: 0.65,
+          opacity: 0.75,
           zIndex: 1,
-          filter: 'brightness(1.0) contrast(1.2)'
+          filter: 'brightness(1.1) contrast(1.15)'
         }}
         onLoadedData={(e) => {
           console.log('Video loaded');
