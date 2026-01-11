@@ -272,50 +272,50 @@ const ProcessFlow = () => {
         </div>
 
         {/* Circular Engine Visualization */}
-        <div style={{
-          maxWidth: '800px',
+        <div className="engine-container" style={{
+          maxWidth: '600px',
           margin: '0 auto',
           position: 'relative',
-          paddingTop: '60px',
-          paddingBottom: '60px'
+          paddingTop: '40px',
+          paddingBottom: '40px'
         }}>
-          {/* Container for proper centering */}
-          <div style={{
+          {/* Container for proper centering - responsive sizing */}
+          <div className="engine-wrapper" style={{
             position: 'relative',
-            width: '700px',
-            height: '700px',
+            width: '500px',
+            height: '500px',
             margin: '0 auto'
           }}>
             {/* Engine Core - Absolutely centered */}
-            <div style={{
+            <div className="engine-core" style={{
               position: 'absolute',
               top: '50%',
               left: '50%',
               transform: 'translate(-50%, -50%)',
-              width: '200px',
-              height: '200px',
+              width: '140px',
+              height: '140px',
               borderRadius: '50%',
               background: 'linear-gradient(135deg, rgba(218, 255, 1, 0.15) 0%, rgba(0, 157, 255, 0.15) 100%)',
-              border: '3px solid var(--accent-primary)',
+              border: '2px solid var(--accent-primary)',
               display: 'flex',
               flexDirection: 'column',
               alignItems: 'center',
               justifyContent: 'center',
-              boxShadow: '0 0 60px rgba(218, 255, 1, 0.3), inset 0 0 40px rgba(218, 255, 1, 0.1)',
+              boxShadow: '0 0 40px rgba(218, 255, 1, 0.3), inset 0 0 30px rgba(218, 255, 1, 0.1)',
               animation: 'pulse-glow 3s ease-in-out infinite',
               zIndex: 10
             }}>
-              <div style={{
-                fontSize: '42px',
+              <div className="engine-core-text" style={{
+                fontSize: '28px',
                 fontWeight: '900',
                 color: 'var(--accent-primary)',
-                marginBottom: '4px',
+                marginBottom: '2px',
                 textShadow: '0 0 20px rgba(218, 255, 1, 0.5)',
                 textAlign: 'center',
                 lineHeight: '1'
               }}>voqtive7</div>
               <div style={{
-                fontSize: '12px',
+                fontSize: '10px',
                 color: 'var(--text-secondary)',
                 textTransform: 'uppercase',
                 letterSpacing: '2px',
@@ -324,12 +324,12 @@ const ProcessFlow = () => {
             </div>
 
             {/* Rotating ring */}
-            <div style={{
+            <div className="rotating-ring" style={{
               position: 'absolute',
               top: '50%',
               left: '50%',
-              width: '600px',
-              height: '600px',
+              width: '420px',
+              height: '420px',
               transform: 'translate(-50%, -50%)',
               borderRadius: '50%',
               border: '2px dashed var(--border-primary)',
@@ -339,7 +339,7 @@ const ProcessFlow = () => {
 
             {/* Stage nodes on the circle */}
             {stages.map((stage, index) => {
-              const radius = 280;
+              const radius = 200; // Reduced from 280
               const angleRad = (stage.angle * Math.PI) / 180;
               const x = radius * Math.cos(angleRad);
               const y = radius * Math.sin(angleRad);
@@ -347,21 +347,25 @@ const ProcessFlow = () => {
               return (
                 <div
                   key={stage.id}
+                  className="stage-position"
+                  data-index={index}
                   style={{
                     position: 'absolute',
                     top: '50%',
                     left: '50%',
+                    '--stage-x': `${x}px`,
+                    '--stage-y': `${y}px`,
                     transform: `translate(calc(-50% + ${x}px), calc(-50% + ${y}px))`,
                     animation: `fade-in-up 0.6s ease-out ${index * 0.1}s backwards`
                   }}
                 >
                   {/* Stage Circle */}
                   <div style={{
-                    width: '110px',
-                    height: '110px',
+                    width: '80px',
+                    height: '80px',
                     borderRadius: '50%',
                     background: 'var(--bg-secondary)',
-                    border: `3px solid ${stage.color}`,
+                    border: `2px solid ${stage.color}`,
                     display: 'flex',
                     flexDirection: 'column',
                     alignItems: 'center',
@@ -369,32 +373,32 @@ const ProcessFlow = () => {
                     position: 'relative',
                     cursor: 'pointer',
                     transition: 'all 0.3s ease',
-                    boxShadow: `0 0 20px ${stage.color}40`
+                    boxShadow: `0 0 15px ${stage.color}40`
                   }}
                   className="stage-node"
                   >
                     {/* Stage number */}
                     <div style={{
-                      fontSize: '28px',
+                      fontSize: '22px',
                       fontWeight: '900',
                       color: stage.color,
-                      marginBottom: '2px'
+                      marginBottom: '1px'
                     }}>{stage.id}</div>
                     
                     {/* Stage label */}
                     <div style={{
-                      fontSize: '12px',
+                      fontSize: '9px',
                       fontWeight: '600',
                       color: 'var(--text-primary)',
                       textAlign: 'center',
                       lineHeight: '1.2',
-                      padding: '0 8px'
+                      padding: '0 4px'
                     }}>{stage.label}</div>
 
                     {/* Pulse ring */}
                     <div style={{
                       position: 'absolute',
-                      inset: '-8px',
+                      inset: '-6px',
                       borderRadius: '50%',
                       border: `2px solid ${stage.color}`,
                       opacity: 0,
@@ -409,10 +413,10 @@ const ProcessFlow = () => {
           {/* Bottom label */}
           <div style={{
             textAlign: 'center',
-            marginTop: '40px'
+            marginTop: '24px'
           }}>
             <p style={{
-              fontSize: '16px',
+              fontSize: '14px',
               color: 'var(--text-muted)',
               fontStyle: 'italic'
             }}>
