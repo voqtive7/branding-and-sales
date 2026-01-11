@@ -59,9 +59,9 @@ const Hero = () => {
           width: '100%',
           height: '100%',
           objectFit: 'cover',
-          opacity: 0.45,
+          opacity: 0.65,
           zIndex: 1,
-          filter: 'brightness(0.8) contrast(1.3)'
+          filter: 'brightness(1.0) contrast(1.2)'
         }}
         onLoadedData={(e) => {
           console.log('Video loaded');
@@ -83,7 +83,7 @@ const Hero = () => {
         left: 0,
         right: 0,
         bottom: 0,
-        background: 'linear-gradient(135deg, rgba(17, 17, 19, 0.55) 0%, rgba(26, 28, 30, 0.50) 100%)',
+        background: 'linear-gradient(135deg, rgba(17, 17, 19, 0.40) 0%, rgba(26, 28, 30, 0.35) 100%)',
         zIndex: 2
       }} />
 
