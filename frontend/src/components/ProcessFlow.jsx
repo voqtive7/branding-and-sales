@@ -438,8 +438,8 @@ const ProcessFlow = () => {
         }
 
         @keyframes rotate-slow {
-          from { transform: rotate(0deg); }
-          to { transform: rotate(360deg); }
+          from { transform: translate(-50%, -50%) rotate(0deg); }
+          to { transform: translate(-50%, -50%) rotate(360deg); }
         }
 
         @keyframes pulse-ring {
@@ -452,16 +452,76 @@ const ProcessFlow = () => {
           box-shadow: 0 0 40px var(--accent-primary) !important;
         }
 
+        /* Tablet view */
         @media (max-width: 768px) {
+          .engine-wrapper {
+            width: 340px !important;
+            height: 340px !important;
+          }
+          .engine-core {
+            width: 100px !important;
+            height: 100px !important;
+          }
+          .engine-core-text {
+            font-size: 18px !important;
+          }
+          .rotating-ring {
+            width: 280px !important;
+            height: 280px !important;
+          }
           .stage-node {
+            width: 58px !important;
+            height: 58px !important;
+          }
+          .stage-node > div:first-child {
+            font-size: 16px !important;
+          }
+          .stage-node > div:nth-child(2) {
+            font-size: 7px !important;
+          }
+          .stage-position {
+            transform: translate(calc(-50% + calc(var(--stage-x) * 0.68)), calc(-50% + calc(var(--stage-y) * 0.68))) !important;
+          }
+        }
+
+        /* Mobile view */
+        @media (max-width: 480px) {
+          .engine-container {
+            padding-top: 20px !important;
+            padding-bottom: 20px !important;
+          }
+          .engine-wrapper {
+            width: 280px !important;
+            height: 280px !important;
+          }
+          .engine-core {
             width: 80px !important;
             height: 80px !important;
           }
+          .engine-core-text {
+            font-size: 14px !important;
+          }
+          .engine-core > div:last-child {
+            font-size: 8px !important;
+            letter-spacing: 1px !important;
+          }
+          .rotating-ring {
+            width: 230px !important;
+            height: 230px !important;
+          }
+          .stage-node {
+            width: 48px !important;
+            height: 48px !important;
+          }
           .stage-node > div:first-child {
-            font-size: 24px !important;
+            font-size: 14px !important;
           }
           .stage-node > div:nth-child(2) {
-            font-size: 11px !important;
+            font-size: 6px !important;
+            padding: 0 2px !important;
+          }
+          .stage-position {
+            transform: translate(calc(-50% + calc(var(--stage-x) * 0.55)), calc(-50% + calc(var(--stage-y) * 0.55))) !important;
           }
         }
       `}</style>
