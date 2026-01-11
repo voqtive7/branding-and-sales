@@ -305,3 +305,8 @@ body {
 section[id] {
   scroll-margin-top: 100px;
 }
+
+/* Extra offset for About section on desktop */
+#about {
+  scroll-margin-top: 120px;
+}
