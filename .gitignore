@@ -80,3 +80,7 @@ agenthub/agents/youtube/db
 android-sdk/ -e 
 # Environment files - Note: .env files are committed for Emergent deployment
 # Emergent auto-updates these with production values during deployment
+-e 
+# Environment files
+*.env
+*.env.*
