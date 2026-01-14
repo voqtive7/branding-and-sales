@@ -3,19 +3,21 @@
 
 from pptx import Presentation
 from pptx.util import Inches, Pt
-from pptx.dml.color import RgbColor
+from pptx.util import Emu
 from pptx.enum.text import PP_ALIGN, MSO_ANCHOR
 from pptx.enum.shapes import MSO_SHAPE
+from pptx.oxml.ns import nsmap
+from pptx.dml.color import RGBColor
 import os
 
 # Brand colors
-BG_PRIMARY = RgbColor(17, 17, 19)
-BG_SECONDARY = RgbColor(26, 26, 29)
-ACCENT_PRIMARY = RgbColor(218, 255, 1)
-ACCENT_BLUE = RgbColor(0, 157, 255)
-TEXT_PRIMARY = RgbColor(255, 255, 255)
-TEXT_SECONDARY = RgbColor(180, 180, 180)
-TEXT_MUTED = RgbColor(128, 128, 128)
+BG_PRIMARY = RGBColor(17, 17, 19)
+BG_SECONDARY = RGBColor(26, 26, 29)
+ACCENT_PRIMARY = RGBColor(218, 255, 1)
+ACCENT_BLUE = RGBColor(0, 157, 255)
+TEXT_PRIMARY = RGBColor(255, 255, 255)
+TEXT_SECONDARY = RGBColor(180, 180, 180)
+TEXT_MUTED = RGBColor(128, 128, 128)
 
 def set_slide_background(slide, color=BG_PRIMARY):
     """Set slide background to dark color"""
@@ -163,7 +165,7 @@ def add_content_slide(prs, section_label, title, bullets=None, highlight_text=No
     if highlight_text:
         highlight_shape = slide.shapes.add_shape(MSO_SHAPE.ROUNDED_RECTANGLE, Inches(0.5), Inches(6), Inches(9), Inches(0.7))
         highlight_shape.fill.solid()
-        highlight_shape.fill.fore_color.rgb = RgbColor(30, 35, 25)
+        highlight_shape.fill.fore_color.rgb = RGBColor(30, 35, 25)
         highlight_shape.line.color.rgb = ACCENT_PRIMARY
         
         hl_text = slide.shapes.add_textbox(Inches(0.7), Inches(6.15), Inches(8.6), Inches(0.5))
